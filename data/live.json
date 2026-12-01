@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-01T04:04:52.776751+00:00",
+  "generated_at": "2026-12-01T22:58:35.152117+00:00",
   "stories": [
+    {
+      "category": "geo",
+      "impact": "critical",
+      "time": "Tue, 01 Dec 2026 12:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Gold Posts a Third Straight Monthly Loss as a December Fed Hike Looms",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Gold ended November with its third straight monthly loss, down 6.4% for the month, and it has now fallen more than 31% since the U.S.-Israeli war with Iran began in late February, according to Reuters. Reuters reported T"
+    },
     {
       "category": "macro",
       "impact": "high",
@@ -80,7 +89,7 @@
       "source": "ForexFactory calendar",
       "headline": "USD Non-Farm Employment Change",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 94K · Previous: 165K"
+      "summary": "Forecast: 92K · Previous: 165K"
     },
     {
       "category": "macro",
@@ -117,15 +126,6 @@
       "headline": "EUR Spanish Parliamentary Election",
       "why": "Scheduled EUR data release — historically moves EUR pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "2026-11-30T02:29:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "EUR German Prelim CPI m/m",
-      "why": "Scheduled EUR data release — historically moves EUR pairs, yields, and risk sentiment.",
-      "summary": "Forecast: -0.3% · Previous: -0.2%"
     }
   ]
 }
