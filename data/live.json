@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:05:16.854246+00:00",
+  "generated_at": "2026-12-01T04:04:52.776751+00:00",
   "stories": [
     {
       "category": "macro",
@@ -44,7 +44,7 @@
       "source": "ForexFactory calendar",
       "headline": "CHF CPI m/m",
       "why": "Scheduled CHF data release — historically moves CHF pairs, yields, and risk sentiment.",
-      "summary": "Forecast: -0.3% · Previous: 0.2%"
+      "summary": "Forecast: -0.2% · Previous: 0.2%"
     },
     {
       "category": "macro",
@@ -53,7 +53,7 @@
       "source": "ForexFactory calendar",
       "headline": "CAD Employment Change",
       "why": "Scheduled CAD data release — historically moves CAD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 20.3K · Previous: -4.7K"
+      "summary": "Forecast: 19.2K · Previous: -4.7K"
     },
     {
       "category": "macro",
@@ -80,7 +80,7 @@
       "source": "ForexFactory calendar",
       "headline": "USD Non-Farm Employment Change",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 92K · Previous: 165K"
+      "summary": "Forecast: 94K · Previous: 165K"
     },
     {
       "category": "macro",
@@ -112,20 +112,20 @@
     {
       "category": "macro",
       "impact": "medium",
+      "time": "2026-11-29T06:15:00-05:00",
+      "source": "ForexFactory calendar",
+      "headline": "EUR Spanish Parliamentary Election",
+      "why": "Scheduled EUR data release — historically moves EUR pairs, yields, and risk sentiment.",
+      "summary": "Scheduled economic release."
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
       "time": "2026-11-30T02:29:00-05:00",
       "source": "ForexFactory calendar",
       "headline": "EUR German Prelim CPI m/m",
       "why": "Scheduled EUR data release — historically moves EUR pairs, yields, and risk sentiment.",
       "summary": "Forecast: -0.3% · Previous: -0.2%"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "2026-11-30T09:30:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "EUR ECB President Lagarde Speaks",
-      "why": "Scheduled EUR data release — historically moves EUR pairs, yields, and risk sentiment.",
-      "summary": "Scheduled economic release."
     }
   ]
 }
