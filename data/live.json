@@ -1,14 +1,23 @@
 {
-  "generated_at": "2026-12-01T22:58:35.152117+00:00",
+  "generated_at": "2026-12-02T18:07:11.582466+00:00",
   "stories": [
     {
       "category": "geo",
       "impact": "critical",
-      "time": "Tue, 01 Dec 2026 12:00:00 -0600",
+      "time": "Wed, 02 Dec 2026 11:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Gold Posts a Third Straight Monthly Loss as a December Fed Hike Looms",
+      "headline": "Iran War Energy Shock Threatens to Force Another UK Rate Hike",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Gold ended November with its third straight monthly loss, down 6.4% for the month, and it has now fallen more than 31% since the U.S.-Israeli war with Iran began in late February, according to Reuters. Reuters reported T"
+      "summary": "The Bank of England’s deputy governor has warned that the central bank may have to raise interest rates for a second time later this month, despite the inflationary impact of the Iran war being “weaker than expected”. Sa"
+    },
+    {
+      "category": "geo",
+      "impact": "critical",
+      "time": "Wed, 02 Dec 2026 09:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Iran War Spurs Gulf Exporters to Expand Overseas Oil Storage",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "The major Persian Gulf oil exporters are looking to strike deals to store more crude closer to key demand centers as a way to partly offset future disruptions to oil flows. Saudi Arabia’s state oil giant Aramco and Abu D"
     },
     {
       "category": "macro",
@@ -101,30 +110,21 @@
       "summary": "Forecast: 4.1% · Previous: 4.1%"
     },
     {
+      "category": "minerals",
+      "impact": "high",
+      "time": "Wed, 02 Dec 2026 10:12:47 -0600",
+      "source": "OilPrice.com",
+      "headline": "Brent Tops $96 as Iran Reports Two More Tanker Mine Strikes",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Brent crude traded at $96.20 per barrel at 10:23 a.m. ET on Wednesday, up 1.49% on the day, after Iran's Revolutionary Guards said two more tankers had struck mines in the Strait of Hormuz late Tuesday. West Texas Interm"
+    },
+    {
       "category": "macro",
       "impact": "medium",
       "time": "2026-11-29T05:15:00-05:00",
       "source": "ForexFactory calendar",
       "headline": "All OPEC-JMMC Meetings",
       "why": "Scheduled All data release — historically moves All pairs, yields, and risk sentiment.",
-      "summary": "Scheduled economic release."
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "2026-11-29T06:15:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "All OPEC Meetings",
-      "why": "Scheduled All data release — historically moves All pairs, yields, and risk sentiment.",
-      "summary": "Scheduled economic release."
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "2026-11-29T06:15:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "EUR Spanish Parliamentary Election",
-      "why": "Scheduled EUR data release — historically moves EUR pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
     }
   ]
