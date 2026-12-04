@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:50:28.620636+00:00",
+  "generated_at": "2026-12-04T10:07:48.249756+00:00",
   "stories": [
     {
       "category": "macro",
@@ -92,13 +92,13 @@
       "summary": "Forecast: 4.1% · Previous: 4.1%"
     },
     {
-      "category": "macro",
+      "category": "geo",
       "impact": "high",
-      "time": "Thu, 03 Dec 2026 11:00:00 -0600",
+      "time": "Fri, 04 Dec 2026 01:45:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon",
+      "headline": "Argentina Targets Four More Firms Over Falklands Oil Development",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Americans are finally getting some relief at the gasoline pump. After reaching approximately $4.48 per gallon in late September, the national average price of regular gasoline has fallen to about $3.53 as of November 28."
+      "summary": "Argentina’s government will begin sanctions proceedings against four companies involved in oil exploration activities off the coast of the Falklands, whose British ownership Argentina is disputing. The companies include "
     },
     {
       "category": "macro",
