@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-06T09:16:57.024482+00:00",
+  "generated_at": "2026-12-06T18:05:48.184471+00:00",
   "stories": [
+    {
+      "category": "geo",
+      "impact": "critical",
+      "time": "Sun, 06 Dec 2026 10:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "How the Iran War Is Permanently Reshaping Global Energy Markets",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Several international organisations and energy experts now expect long-term change in the global energy landscape in response to the closure of the Strait of Hormuz and ongoing geopolitical challenges. While limitations "
+    },
     {
       "category": "macro",
       "impact": "high",
@@ -115,15 +124,6 @@
       "time": "2026-12-09T14:00:00-05:00",
       "source": "ForexFactory calendar",
       "headline": "USD FOMC Economic Projections",
-      "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
-      "summary": "Scheduled economic release."
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-09T14:00:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "USD FOMC Statement",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
     }
