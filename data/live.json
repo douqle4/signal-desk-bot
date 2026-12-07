@@ -1,24 +1,6 @@
 {
-  "generated_at": "2026-12-07T09:32:31.670304+00:00",
+  "generated_at": "2026-12-07T23:39:11.355462+00:00",
   "stories": [
-    {
-      "category": "macro",
-      "impact": "critical",
-      "time": "Sun, 06 Dec 2026 16:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Imports of liquefied natural gas this year are set to decline in the two biggest importing regions as prices have often become prohibitive as a result of the war in the Middle East. The bad news for Europe: it will have "
-    },
-    {
-      "category": "geo",
-      "impact": "critical",
-      "time": "Sun, 06 Dec 2026 10:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "How the Iran War Is Permanently Reshaping Global Energy Markets",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Several international organisations and energy experts now expect long-term change in the global energy landscape in response to the closure of the Strait of Hormuz and ongoing geopolitical challenges. While limitations "
-    },
     {
       "category": "macro",
       "impact": "high",
@@ -126,6 +108,24 @@
       "headline": "USD Federal Funds Rate",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
       "summary": "Forecast: 4.25% · Previous: 4.00%"
+    },
+    {
+      "category": "macro",
+      "impact": "high",
+      "time": "2026-12-09T14:00:00-05:00",
+      "source": "ForexFactory calendar",
+      "headline": "USD FOMC Economic Projections",
+      "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
+      "summary": "Scheduled economic release."
+    },
+    {
+      "category": "macro",
+      "impact": "high",
+      "time": "2026-12-09T14:00:00-05:00",
+      "source": "ForexFactory calendar",
+      "headline": "USD FOMC Statement",
+      "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
+      "summary": "Scheduled economic release."
     }
   ]
 }
