@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-07T23:39:11.355462+00:00",
+  "generated_at": "2026-12-08T10:13:00.935538+00:00",
   "stories": [
+    {
+      "category": "macro",
+      "impact": "critical",
+      "time": "Mon, 07 Dec 2026 19:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Libya’s Oil Revival Threatened by Spillover From the Ukraine War",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Libya's oil and Russia's foothold in eastern Libya are both at stake as Khalifa Haftar balances his Russian arms supplier against his new Turkish partner. On December 7, an African Union official said the Türkiye-Africa "
+    },
     {
       "category": "macro",
       "impact": "high",
@@ -115,15 +124,6 @@
       "time": "2026-12-09T14:00:00-05:00",
       "source": "ForexFactory calendar",
       "headline": "USD FOMC Economic Projections",
-      "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
-      "summary": "Scheduled economic release."
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-09T14:00:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "USD FOMC Statement",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
     }
