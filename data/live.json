@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-09T22:17:11.773582+00:00",
+  "generated_at": "2026-12-10T10:40:19.661776+00:00",
   "stories": [
-    {
-      "category": "minerals",
-      "impact": "critical",
-      "time": "Wed, 09 Dec 2026 15:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Iraq’s Pivot Toward Egypt Could Reshape Middle Eastern Energy Flows",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The U.S. may not yet have won the war against Iran, but it is determined to win the peace, and a vital part of this is moving Iran’s key regional ally, Iraq, into Washington’s sphere of influence. A critical part of this"
-    },
     {
       "category": "macro",
       "impact": "high",
@@ -124,6 +115,15 @@
       "time": "2026-12-09T14:00:00-05:00",
       "source": "ForexFactory calendar",
       "headline": "USD FOMC Economic Projections",
+      "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
+      "summary": "Scheduled economic release."
+    },
+    {
+      "category": "macro",
+      "impact": "high",
+      "time": "2026-12-09T14:00:00-05:00",
+      "source": "ForexFactory calendar",
+      "headline": "USD FOMC Statement",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
     }
