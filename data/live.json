@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-11T04:12:55.821260+00:00",
+  "generated_at": "2026-12-11T21:14:44.244732+00:00",
   "stories": [
+    {
+      "category": "geo",
+      "impact": "critical",
+      "time": "Fri, 11 Dec 2026 11:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "An accelerated shift toward electric vehicles amid the spike in oil prices in the Iran war means China likely saw peak oil demand last year, according to the think tank of the biggest Chinese and Asian refiner by capacit"
+    },
     {
       "category": "macro",
       "impact": "high",
@@ -115,15 +124,6 @@
       "time": "2026-12-09T14:00:00-05:00",
       "source": "ForexFactory calendar",
       "headline": "USD FOMC Economic Projections",
-      "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
-      "summary": "Scheduled economic release."
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-09T14:00:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "USD FOMC Statement",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
     }
