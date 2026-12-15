@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-14T08:08:43.011857+00:00",
+  "generated_at": "2026-12-15T05:30:26.700711+00:00",
   "stories": [
+    {
+      "category": "macro",
+      "impact": "critical",
+      "time": "Mon, 14 Dec 2026 19:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "China's oil demand peaked in 2025, the biggest Chinese and Asian refiner said last week, confirming that this year's Middle East crisis accelerated the shift toward electric vehicles. The supply disruption and the result"
+    },
     {
       "category": "macro",
       "impact": "high",
@@ -53,7 +62,7 @@
       "source": "ForexFactory calendar",
       "headline": "USD PPI m/m",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: -0.2% · Previous: 0.3%"
+      "summary": "Forecast: -0.1% · Previous: 0.3%"
     },
     {
       "category": "macro",
@@ -98,7 +107,7 @@
       "source": "ForexFactory calendar",
       "headline": "AUD Employment Change",
       "why": "Scheduled AUD data release — historically moves AUD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 20.5K · Previous: -43.5K"
+      "summary": "Forecast: 23.0K · Previous: -43.5K"
     },
     {
       "category": "macro",
@@ -117,15 +126,6 @@
       "headline": "GBP Monetary Policy Summary",
       "why": "Scheduled GBP data release — historically moves GBP pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-17T07:00:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "GBP MPC Official Bank Rate Votes",
-      "why": "Scheduled GBP data release — historically moves GBP pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 6-0-3 · Previous: 9-0-0"
     }
   ]
 }
