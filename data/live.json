@@ -1,14 +1,23 @@
 {
-  "generated_at": "2026-12-15T05:30:26.700711+00:00",
+  "generated_at": "2026-12-16T01:59:48.327118+00:00",
   "stories": [
+    {
+      "category": "geo",
+      "impact": "critical",
+      "time": "Tue, 15 Dec 2026 19:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "South Korea has emerged as one of the most striking examples of how the surge in LNG prices following the outbreak of the US-Iran war has reshaped Asia’s power markets. Having pledged to phase out coal-fired generation b"
+    },
     {
       "category": "macro",
       "impact": "critical",
-      "time": "Mon, 14 Dec 2026 19:00:00 -0600",
+      "time": "Tue, 15 Dec 2026 13:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
+      "headline": "Russia’s Fuel Dominance in Tajikistan Is Beginning to Crack",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "China's oil demand peaked in 2025, the biggest Chinese and Asian refiner said last week, confirming that this year's Middle East crisis accelerated the shift toward electric vehicles. The supply disruption and the result"
+      "summary": "Tajikistan, one of Central Asia's most Russia-dependent economies, has sharply reduced its reliance on Russian fuel imports in recent months, turning to regional suppliers as the Kremlin's war against Ukraine exposes the"
     },
     {
       "category": "macro",
@@ -117,15 +126,6 @@
       "headline": "AUD Unemployment Rate",
       "why": "Scheduled AUD data release — historically moves AUD pairs, yields, and risk sentiment.",
       "summary": "Forecast: 4.9% · Previous: 4.9%"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-17T07:00:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "GBP Monetary Policy Summary",
-      "why": "Scheduled GBP data release — historically moves GBP pairs, yields, and risk sentiment.",
-      "summary": "Scheduled economic release."
     }
   ]
 }
