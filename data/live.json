@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-18T04:27:22.146362+00:00",
+  "generated_at": "2026-12-18T10:44:49.628051+00:00",
   "stories": [
+    {
+      "category": "macro",
+      "impact": "critical",
+      "time": "Fri, 18 Dec 2026 02:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Goldman Sachs Warns of Prolonged Pain for Oil Shippers",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Freight costs for maritime transport will remain elevated until the war in the Middle East ends, Goldman Sachs has forecast, citing soaring tanker rates amid ship-to-ship transfers and attacks on vessels in the Persian G"
+    },
+    {
+      "category": "macro",
+      "impact": "critical",
+      "time": "Fri, 18 Dec 2026 01:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Why Oil Prices Could Remain Stubbornly High in 2027",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Crude oil prices could remain elevated in 2027, with Brent crude ranging between $80 and $90 per barrel for most of the year, ICICI Bank has forecast, citing the war in the Middle East and the resulting supply disruption"
+    },
     {
       "category": "geo",
       "impact": "critical",
@@ -108,24 +126,6 @@
       "headline": "AUD Employment Change",
       "why": "Scheduled AUD data release — historically moves AUD pairs, yields, and risk sentiment.",
       "summary": "Forecast: 21.5K · Previous: -43.5K"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-16T19:30:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "AUD Unemployment Rate",
-      "why": "Scheduled AUD data release — historically moves AUD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 4.9% · Previous: 4.9%"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-17T07:00:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "GBP Monetary Policy Summary",
-      "why": "Scheduled GBP data release — historically moves GBP pairs, yields, and risk sentiment.",
-      "summary": "Scheduled economic release."
     }
   ]
 }
