@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-19T16:40:18.980252+00:00",
+  "generated_at": "2026-12-19T20:03:37.764863+00:00",
   "stories": [
-    {
-      "category": "geo",
-      "impact": "critical",
-      "time": "Fri, 18 Dec 2026 11:30:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Iran's Factories Lose Power as Gas Shortages Worsen",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Iran is keeping universities closed and cutting electricity to industrial parks for as many as three days a week as natural gas shortages worsen, with some of the production capacity lost during the war not expected to r"
-    },
     {
       "category": "macro",
       "impact": "high",
@@ -126,6 +117,15 @@
       "headline": "GBP Monetary Policy Summary",
       "why": "Scheduled GBP data release — historically moves GBP pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
+    },
+    {
+      "category": "macro",
+      "impact": "high",
+      "time": "2026-12-17T07:00:00-05:00",
+      "source": "ForexFactory calendar",
+      "headline": "GBP MPC Official Bank Rate Votes",
+      "why": "Scheduled GBP data release — historically moves GBP pairs, yields, and risk sentiment.",
+      "summary": "Forecast: 5-0-4 · Previous: 9-0-0"
     }
   ]
 }
