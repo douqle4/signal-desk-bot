@@ -1,131 +1,131 @@
 {
-  "generated_at": "2026-12-20T02:10:11.074716+00:00",
+  "generated_at": "2026-12-20T08:37:01.249526+00:00",
   "stories": [
     {
       "category": "macro",
       "impact": "high",
-      "time": "2026-12-14T08:30:00-05:00",
+      "time": "2026-12-23T08:30:00-05:00",
       "source": "ForexFactory calendar",
-      "headline": "CAD CPI m/m",
+      "headline": "CAD GDP m/m",
       "why": "Scheduled CAD data release — historically moves CAD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: -0.4% · Previous: 0.2%"
+      "summary": "Forecast: 0.2% · Previous: -0.3%"
     },
     {
       "category": "macro",
       "impact": "high",
-      "time": "2026-12-14T08:30:00-05:00",
+      "time": "2026-12-23T08:30:00-05:00",
       "source": "ForexFactory calendar",
-      "headline": "CAD Median CPI y/y",
-      "why": "Scheduled CAD data release — historically moves CAD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 2.1% · Previous: 2.0%"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-14T08:30:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "CAD Trimmed CPI y/y",
-      "why": "Scheduled CAD data release — historically moves CAD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 1.9% · Previous: 1.8%"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-15T02:00:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "GBP Unemployment Rate",
-      "why": "Scheduled GBP data release — historically moves GBP pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 4.6% · Previous: 4.6%"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-15T08:30:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "USD Core PPI m/m",
+      "headline": "USD Core PCE Price Index m/m",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
       "summary": "Forecast: 0.2% · Previous: 0.3%"
     },
     {
       "category": "macro",
       "impact": "high",
-      "time": "2026-12-15T08:30:00-05:00",
+      "time": "2026-12-23T08:30:00-05:00",
       "source": "ForexFactory calendar",
-      "headline": "USD PPI m/m",
+      "headline": "USD Final GDP q/q",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: -0.1% · Previous: 0.3%"
+      "summary": "Forecast: 4.3% · Previous: 4.3%"
     },
     {
       "category": "macro",
       "impact": "high",
-      "time": "2026-12-16T02:00:00-05:00",
+      "time": "2026-12-23T20:05:00-05:00",
       "source": "ForexFactory calendar",
-      "headline": "GBP CPI y/y",
-      "why": "Scheduled GBP data release — historically moves GBP pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 3.7% · Previous: 3.6%"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-16T08:30:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "USD Core Retail Sales m/m",
-      "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: -0.1% · Previous: 0.6%"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-16T08:30:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "USD Retail Sales m/m",
-      "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 0.0% · Previous: 0.2%"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-16T16:45:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "NZD GDP q/q",
-      "why": "Scheduled NZD data release — historically moves NZD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 0.5% · Previous: 0.2%"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-16T19:30:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "AUD Employment Change",
-      "why": "Scheduled AUD data release — historically moves AUD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 21.5K · Previous: -43.5K"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-16T19:30:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "AUD Unemployment Rate",
-      "why": "Scheduled AUD data release — historically moves AUD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 4.9% · Previous: 4.9%"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-17T07:00:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "GBP Monetary Policy Summary",
-      "why": "Scheduled GBP data release — historically moves GBP pairs, yields, and risk sentiment.",
+      "headline": "JPY BOJ Gov Ueda Speaks",
+      "why": "Scheduled JPY data release — historically moves JPY pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
     },
     {
       "category": "macro",
-      "impact": "high",
-      "time": "2026-12-17T07:00:00-05:00",
+      "impact": "medium",
+      "time": "2026-12-22T10:00:00-05:00",
       "source": "ForexFactory calendar",
-      "headline": "GBP MPC Official Bank Rate Votes",
-      "why": "Scheduled GBP data release — historically moves GBP pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 5-0-4 · Previous: 9-0-0"
+      "headline": "USD CB Consumer Confidence",
+      "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
+      "summary": "Forecast: 101.6 · Previous: 103.3"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "2026-12-23T08:30:00-05:00",
+      "source": "ForexFactory calendar",
+      "headline": "USD Final GDP Price Index q/q",
+      "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
+      "summary": "Forecast: 1.9% · Previous: 1.9%"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "2026-12-24T18:30:00-05:00",
+      "source": "ForexFactory calendar",
+      "headline": "JPY Tokyo Core CPI y/y",
+      "why": "Scheduled JPY data release — historically moves JPY pairs, yields, and risk sentiment.",
+      "summary": "Forecast: 3.2% · Previous: 2.9%"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Sat, 19 Dec 2026 18:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Germany May Need 50 New Power Plants to Keep the Lights On",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Germany has been the spearhead of the European Union's energy transition with its Energiewende program aiming to cut the country's reliance on hydrocarbons and nuclear in favor of wind and solar. This program has now led"
+    },
+    {
+      "category": "minerals",
+      "impact": "medium",
+      "time": "Sat, 19 Dec 2026 16:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "The AI Boom Is Fueling a New Copper Rush in Latin America",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Latin America’s copper reserves have attracted significant international investment in recent years as mining companies have raced to supply more copper to support the global green transition. Now, as the demand from dat"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Sat, 19 Dec 2026 14:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "The Trump administration’s goal to “produce lasting American dominance in the global nuclear energy market” faces a major catch-22. As the nuclear power sector grows, so too does its demand for enriched nuclear fuel – ne"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Sat, 19 Dec 2026 12:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Sunlight Recycling Trick Could Dent China's Metals Grip",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "E-waste is the fastest-growing solid waste stream on the planet. The amount of electronic waste that the world throws away every year is growing at a rate five times faster than the rate of recycling these materials. In "
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Sat, 19 Dec 2026 10:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Australia’s Largest Untapped Gas Resource Faces a Funding Crunch",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Woodside got its Australian North West Shelf (NWS) Project operating license extended until 2070 last year, which could allow it to process third-party gas, such as from the Browse Basin, if broader development proposals"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Fri, 18 Dec 2026 17:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Can Elon Musk Really Launch Millions of Data Centers into Space?",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Elon Musk wants to build a million data centers in space by 2040, and the United States has already approved the launch of one million data rockets to help make that dream become a reality. Just how much energy and money"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Fri, 18 Dec 2026 15:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Yemen's Houthis claimed attacks on two Saudi oil refineries, two power stations, and a natural gas plant on Friday. Saudi Arabia has confirmed an attack on an electricity distribution station in Jazan, but has not report"
     }
   ]
 }
