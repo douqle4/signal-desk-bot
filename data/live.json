@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-20T19:28:20.874026+00:00",
+  "generated_at": "2026-12-20T22:42:51.479908+00:00",
   "stories": [
+    {
+      "category": "geo",
+      "impact": "critical",
+      "time": "Sun, 20 Dec 2026 16:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "How the Hormuz Crisis Is Redrawing India’s Energy Map",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "India, known for its strong refining industry, has long depended on imports from the Middle East for most of its liquefied natural gas (LNG). However, the war in Iran and the broader Middle East conflict have led India t"
+    },
     {
       "category": "macro",
       "impact": "high",
@@ -117,15 +126,6 @@
       "headline": "Sunlight Recycling Trick Could Dent China's Metals Grip",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "E-waste is the fastest-growing solid waste stream on the planet. The amount of electronic waste that the world throws away every year is growing at a rate five times faster than the rate of recycling these materials. In "
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Sat, 19 Dec 2026 10:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Australia’s Largest Untapped Gas Resource Faces a Funding Crunch",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Woodside got its Australian North West Shelf (NWS) Project operating license extended until 2070 last year, which could allow it to process third-party gas, such as from the Browse Basin, if broader development proposals"
     }
   ]
 }
