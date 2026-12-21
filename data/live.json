@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-21T01:52:39.691935+00:00",
+  "generated_at": "2026-12-21T08:32:30.264233+00:00",
   "stories": [
+    {
+      "category": "geo",
+      "impact": "critical",
+      "time": "Mon, 21 Dec 2026 02:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Iran War Deepens China’s Dependence on U.S. Ethane",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "The commodity trade disruption caused by the war between the United States and Israel with Iran has deepened China’s dependence on U.S. ethane to almost 100% of all imports. Over the period between January and November, "
+    },
     {
       "category": "geo",
       "impact": "critical",
@@ -76,6 +85,24 @@
     {
       "category": "macro",
       "impact": "medium",
+      "time": "Mon, 21 Dec 2026 01:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Drones attacked two tankers off the Iraqi coast on Sunday, damaging both, Bloomberg reported today, citing updates from the UK Maritime Trade Operations outlet, which also reported an attack on a bulk carrier in the Stra"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Sun, 20 Dec 2026 23:45:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Crude oil prices started the week with gains today, following reports on Friday of fresh Houthi attacks on Saudi targets including two Saudi oil refineries, two power stations, and a natural gas plant. At the time of wri"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
       "time": "Sun, 20 Dec 2026 18:00:00 -0600",
       "source": "OilPrice.com",
       "headline": "Oil Exports through Hormuz Have Rebounded, At A Cost",
@@ -99,33 +126,6 @@
       "headline": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "Pakistan is pursuing a national energy security strategy through greater diversification to reduce its heavy reliance on fuel imports and bolster national security. After almost a year of energy trade restrictions follow"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Sat, 19 Dec 2026 18:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Germany May Need 50 New Power Plants to Keep the Lights On",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Germany has been the spearhead of the European Union's energy transition with its Energiewende program aiming to cut the country's reliance on hydrocarbons and nuclear in favor of wind and solar. This program has now led"
-    },
-    {
-      "category": "minerals",
-      "impact": "medium",
-      "time": "Sat, 19 Dec 2026 16:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "The AI Boom Is Fueling a New Copper Rush in Latin America",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Latin America’s copper reserves have attracted significant international investment in recent years as mining companies have raced to supply more copper to support the global green transition. Now, as the demand from dat"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Sat, 19 Dec 2026 14:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The Trump administration’s goal to “produce lasting American dominance in the global nuclear energy market” faces a major catch-22. As the nuclear power sector grows, so too does its demand for enriched nuclear fuel – ne"
     }
   ]
 }
