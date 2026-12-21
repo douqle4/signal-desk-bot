@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:42:51.479908+00:00",
+  "generated_at": "2026-12-21T01:52:39.691935+00:00",
   "stories": [
     {
       "category": "geo",
@@ -76,6 +76,15 @@
     {
       "category": "macro",
       "impact": "medium",
+      "time": "Sun, 20 Dec 2026 18:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Middle East oil exporters have shown remarkable flexibility and inventiveness in pushing their crude cargoes out of the Strait of Hormuz ten months after the mother of all shocks hit the market. Thanks to shuttle-shippin"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
       "time": "Sun, 20 Dec 2026 12:00:00 -0600",
       "source": "OilPrice.com",
       "headline": "Geothermal Can't Match Wind or Solar on Cost, So Why Is Everyone Piling In?",
@@ -117,15 +126,6 @@
       "headline": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "The Trump administration’s goal to “produce lasting American dominance in the global nuclear energy market” faces a major catch-22. As the nuclear power sector grows, so too does its demand for enriched nuclear fuel – ne"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Sat, 19 Dec 2026 12:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Sunlight Recycling Trick Could Dent China's Metals Grip",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "E-waste is the fastest-growing solid waste stream on the planet. The amount of electronic waste that the world throws away every year is growing at a rate five times faster than the rate of recycling these materials. In "
     }
   ]
 }
