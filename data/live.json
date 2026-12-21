@@ -1,23 +1,14 @@
 {
-  "generated_at": "2026-12-21T08:32:30.264233+00:00",
+  "generated_at": "2026-12-21T18:41:58.272380+00:00",
   "stories": [
     {
       "category": "geo",
       "impact": "critical",
-      "time": "Mon, 21 Dec 2026 02:30:00 -0600",
+      "time": "Mon, 21 Dec 2026 09:30:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Iran War Deepens China’s Dependence on U.S. Ethane",
+      "headline": "Australia’s Gas Earnings to Top Gold Exports as LNG Prices Soar",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The commodity trade disruption caused by the war between the United States and Israel with Iran has deepened China’s dependence on U.S. ethane to almost 100% of all imports. Over the period between January and November, "
-    },
-    {
-      "category": "geo",
-      "impact": "critical",
-      "time": "Sun, 20 Dec 2026 16:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "How the Hormuz Crisis Is Redrawing India’s Energy Map",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "India, known for its strong refining industry, has long depended on imports from the Middle East for most of its liquefied natural gas (LNG). However, the war in Iran and the broader Middle East conflict have led India t"
+      "summary": "Australia’s LNG export earnings are set to exceed the value of gold exports in 2026-2027 as soaring LNG prices amid the Iran war are boosting gas revenues, the Australian government said in its Resources and Energy Quart"
     },
     {
       "category": "macro",
@@ -57,6 +48,33 @@
     },
     {
       "category": "macro",
+      "impact": "high",
+      "time": "Mon, 21 Dec 2026 12:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "ExxonMobil Wins Brazil's First Bacalhau Cargo Since Shutdown",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "A 1-million-barrel cargo of Brazilian government crude from the Bacalhau field is scheduled to load Jan. 28–29. It is the first government cargo from the 220,000-bpd field since output was halted on Nov. 18 after an inci"
+    },
+    {
+      "category": "geo",
+      "impact": "high",
+      "time": "Mon, 21 Dec 2026 11:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Washington Moves Against Cuba's Solar Supply",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "The State Department on Friday sanctioned two companies that import Chinese solar panels into Cuba, where solar has kept roughly a fifth of the island's electricity running through nearly a year of U.S. fuel blockade. In"
+    },
+    {
+      "category": "macro",
+      "impact": "high",
+      "time": "Mon, 21 Dec 2026 09:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Ukraine Hits Crimea Bridge as Russia Pounds Power Grid Ahead of Holiday Truce",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Rail traffic was temporarily suspended following an overnight attack on the key bridge linking the occupied Crimean Peninsula to Russia, as Ukrainian President Volodymyr Zelenskyy said Russian air strikes killed at least"
+    },
+    {
+      "category": "macro",
       "impact": "medium",
       "time": "2026-12-22T10:00:00-05:00",
       "source": "ForexFactory calendar",
@@ -83,49 +101,31 @@
       "summary": "Forecast: 3.2% · Previous: 2.9%"
     },
     {
-      "category": "macro",
+      "category": "geo",
       "impact": "medium",
-      "time": "Mon, 21 Dec 2026 01:30:00 -0600",
+      "time": "Mon, 21 Dec 2026 12:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+      "headline": "Why Colombia Cannot Bomb Its Way Out of the Cocaine Crisis",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Drones attacked two tankers off the Iraqi coast on Sunday, damaging both, Bloomberg reported today, citing updates from the UK Maritime Trade Operations outlet, which also reported an attack on a bulk carrier in the Stra"
+      "summary": "From the security of Colombia’s presidential palace, hard-right President Abelardo de la Espriella is preparing a fresh military offensive against the country’s illegal armed groups. But unless the playbook is rewritten,"
     },
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Sun, 20 Dec 2026 23:45:00 -0600",
+      "time": "Mon, 21 Dec 2026 11:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
+      "headline": "The US Microreactor Race Heats Up With $465 Million in Fresh Funding",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Crude oil prices started the week with gains today, following reports on Friday of fresh Houthi attacks on Saudi targets including two Saudi oil refineries, two power stations, and a natural gas plant. At the time of wri"
+      "summary": "With the previous week's nuclear headlines being dominated by France's final investment decision for the first phase of their new grid-scale reactor fleet, the opposite end of the capacity spectrum was left to the back p"
     },
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Sun, 20 Dec 2026 18:00:00 -0600",
+      "time": "Mon, 21 Dec 2026 10:30:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+      "headline": "Russia’s LNG Output Remains Flat at 32.9 Million Tons as EU Ban Looms",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Middle East oil exporters have shown remarkable flexibility and inventiveness in pushing their crude cargoes out of the Strait of Hormuz ten months after the mother of all shocks hit the market. Thanks to shuttle-shippin"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Sun, 20 Dec 2026 12:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Geothermal Can't Match Wind or Solar on Cost, So Why Is Everyone Piling In?",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Iceland is the global poster child for geothermal energy, which provides nearly one-third of the country’s electricity and helps to heat more than 90 percent of its homes. The island nation is naturally suited for produc"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Sun, 20 Dec 2026 10:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Pakistan is pursuing a national energy security strategy through greater diversification to reduce its heavy reliance on fuel imports and bolster national security. After almost a year of energy trade restrictions follow"
+      "summary": "Russia’s LNG production is set to remain flat this year compared to 2025, but Moscow will have to pivot to new export markets after the EU ban on LNG imports takes effect on January 1.  Russia’s production of liquefied n"
     }
   ]
 }
