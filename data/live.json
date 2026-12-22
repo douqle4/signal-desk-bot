@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-22T07:48:45.296562+00:00",
+  "generated_at": "2026-12-22T15:37:31.862564+00:00",
   "stories": [
-    {
-      "category": "macro",
-      "impact": "critical",
-      "time": "Tue, 22 Dec 2026 01:30:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "RBC Challenges 2027 Oil Glut Forecasts and Warns of $120 Crude",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Oil supply may not swing into a glut next year, according to RBC Capital Markets, which estimates the risk of further escalation in the Middle East as considerable, as the prospect of an end to the war between the United"
-    },
     {
       "category": "macro",
       "impact": "high",
@@ -76,56 +67,65 @@
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Mon, 21 Dec 2026 23:50:00 -0600",
+      "time": "Tue, 22 Dec 2026 09:30:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High",
+      "headline": "Big Tech Emissions Soar on Growing AI Demand",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Crude oil prices moved lower today as news of a strong rebound in Saudi exports in October weighed on the market following Monday’s gains. At the time of writing, Brent crude was trading at $90.39 per barrel and West Tex"
+      "summary": "Emissions from energy use at the world’s biggest hyperscalers jumped by one-fifth in 2025 from 2024 as utilities serving their power needs boosted gas-fired power generation and delayed coal plant retirements, an analysi"
+    },
+    {
+      "category": "chips",
+      "impact": "medium",
+      "time": "Tue, 22 Dec 2026 09:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "U.S. Intelligence Links Russia to Deadly Blasts at Major European TNT Plant",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "US intelligence believes Russia's military intelligence service, the GRU, was behind deadly explosions at a Serbian explosives factory, according to a New York Times report citing American and allied intelligence officia"
     },
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Mon, 21 Dec 2026 18:00:00 -0600",
+      "time": "Tue, 22 Dec 2026 08:30:00 -0600",
       "source": "OilPrice.com",
-      "headline": "China Ships 505 Kilograms of Gallium to a U.S. Market That Needs 20 Tons",
+      "headline": "Japan Redraws Fukushima Cleanup Plan as 2051 Deadline Wobbles",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "For the first time since 2023, China in November shipped gallium to the United States, a 505-kilogram cargo that Chinese customs data released on Sunday recorded, Reuters reported. While it makes for a good headline at a"
-    },
-    {
-      "category": "geo",
-      "impact": "medium",
-      "time": "Mon, 21 Dec 2026 17:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "China’s crude oil imports from the Middle East are rebounding, and purchases from Russia and Iran dipped, supporting reports of recovering crude flows out of the Persian Gulf. China is replenishing its oil inventories ri"
+      "summary": "Japan will revise next summer the timeline for complete decommissioning of the damaged Fukushima nuclear power plant amid delays to the plan for removing the melted debris, the most difficult and demanding part of the de"
     },
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Mon, 21 Dec 2026 16:00:00 -0600",
+      "time": "Tue, 22 Dec 2026 07:30:00 -0600",
       "source": "OilPrice.com",
-      "headline": "BAAJA Cuts Federal Red Tape, but Solar's Real Bottleneck Is Local",
+      "headline": "Russia Launches Production at Giant Arctic Gas Field",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The United States just passed the most sweeping energy policy reform in decades, with major implications for the nation’s soaring solar industry. While the Bipartisan American Affordability and Jobs Act (BAAJA) is aimed "
+      "summary": "Russia has just launched production from a massive gas field in the Arctic, but output that was previously expected to feed a new pipeline to China will now be used for domestic Russian consumption amid still unresolved "
     },
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Mon, 21 Dec 2026 15:00:00 -0600",
+      "time": "Tue, 22 Dec 2026 06:30:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Big Oil Resists Spending Spree Despite Record 2026 Windfall",
+      "headline": "QatarEnergy Signs LNG Supply Deal with South Korea’s KOGAS",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The biggest international oil companies remain cautious about splurging the billions of dollars of extra cash they have amassed in 2026, one of the most turbulent years for global oil markets ever. ExxonMobil, Chevron, B"
+      "summary": "QatarEnergy will supply South Korea’s KOGAS with up to 2 million tons per annum (Mtpa) of LNG for three years, starting in 2028, Qatar’s state energy giant said on Tuesday as it looks to boost future sales despite the Ho"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Tue, 22 Dec 2026 05:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "European Gas Prices Near Four-Month Low as U.S. LNG Floods In",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Europe’s benchmark natural gas prices hovered around a four-month low early on Tuesday, as lower Asian LNG demand and record LNG shipments into Europe ease concerns about immediate supply. The front-month price at the Du"
     },
     {
       "category": "minerals",
       "impact": "medium",
-      "time": "Mon, 21 Dec 2026 14:00:00 -0600",
+      "time": "Tue, 22 Dec 2026 03:45:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Can NABEP’s Oil Expansion Help Revive Venezuela?",
+      "headline": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Recent production, export, and restoration data offer a way to examine whether Venezuela's recovering oil-sector activity can translate into sustained employment, stronger domestic businesses, and increased public revenu"
+      "summary": "Another two tankers have hit naval mines while trying to transit the Strait of Hormuz on routes unauthorized by Iran, the Islamic Revolutionary Guards Corps (IRGC) Navy said on Tuesday. The latest incidents reported by I"
     }
   ]
 }
