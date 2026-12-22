@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-21T18:41:58.272380+00:00",
+  "generated_at": "2026-12-22T01:12:40.791340+00:00",
   "stories": [
-    {
-      "category": "geo",
-      "impact": "critical",
-      "time": "Mon, 21 Dec 2026 09:30:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Australia’s Gas Earnings to Top Gold Exports as LNG Prices Soar",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Australia’s LNG export earnings are set to exceed the value of gold exports in 2026-2027 as soaring LNG prices amid the Iran war are boosting gas revenues, the Australian government said in its Resources and Energy Quart"
-    },
     {
       "category": "macro",
       "impact": "high",
@@ -49,29 +40,20 @@
     {
       "category": "macro",
       "impact": "high",
+      "time": "Mon, 21 Dec 2026 13:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Central Asia Faces a Winter Fuel Crisis as Supplies Run Short",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "As winter kicks in, Central Asian states are grappling with fuel shortages. Kyrgyzstan, Tajikistan and Uzbekistan have all introduced emergency steps in recent days to address the brewing supply crisis.  In Bishkek, Adyl"
+    },
+    {
+      "category": "macro",
+      "impact": "high",
       "time": "Mon, 21 Dec 2026 12:30:00 -0600",
       "source": "OilPrice.com",
       "headline": "ExxonMobil Wins Brazil's First Bacalhau Cargo Since Shutdown",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "A 1-million-barrel cargo of Brazilian government crude from the Bacalhau field is scheduled to load Jan. 28–29. It is the first government cargo from the 220,000-bpd field since output was halted on Nov. 18 after an inci"
-    },
-    {
-      "category": "geo",
-      "impact": "high",
-      "time": "Mon, 21 Dec 2026 11:30:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Washington Moves Against Cuba's Solar Supply",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The State Department on Friday sanctioned two companies that import Chinese solar panels into Cuba, where solar has kept roughly a fifth of the island's electricity running through nearly a year of U.S. fuel blockade. In"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "Mon, 21 Dec 2026 09:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Ukraine Hits Crimea Bridge as Russia Pounds Power Grid Ahead of Holiday Truce",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Rail traffic was temporarily suspended following an overnight attack on the key bridge linking the occupied Crimean Peninsula to Russia, as Ukrainian President Volodymyr Zelenskyy said Russian air strikes killed at least"
     },
     {
       "category": "macro",
@@ -101,31 +83,49 @@
       "summary": "Forecast: 3.2% · Previous: 2.9%"
     },
     {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Mon, 21 Dec 2026 18:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "China Ships 505 Kilograms of Gallium to a U.S. Market That Needs 20 Tons",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "For the first time since 2023, China in November shipped gallium to the United States, a 505-kilogram cargo that Chinese customs data released on Sunday recorded, Reuters reported. While it makes for a good headline at a"
+    },
+    {
       "category": "geo",
       "impact": "medium",
-      "time": "Mon, 21 Dec 2026 12:00:00 -0600",
+      "time": "Mon, 21 Dec 2026 17:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Why Colombia Cannot Bomb Its Way Out of the Cocaine Crisis",
+      "headline": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "From the security of Colombia’s presidential palace, hard-right President Abelardo de la Espriella is preparing a fresh military offensive against the country’s illegal armed groups. But unless the playbook is rewritten,"
+      "summary": "China’s crude oil imports from the Middle East are rebounding, and purchases from Russia and Iran dipped, supporting reports of recovering crude flows out of the Persian Gulf. China is replenishing its oil inventories ri"
     },
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Mon, 21 Dec 2026 11:00:00 -0600",
+      "time": "Mon, 21 Dec 2026 16:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "The US Microreactor Race Heats Up With $465 Million in Fresh Funding",
+      "headline": "BAAJA Cuts Federal Red Tape, but Solar's Real Bottleneck Is Local",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "With the previous week's nuclear headlines being dominated by France's final investment decision for the first phase of their new grid-scale reactor fleet, the opposite end of the capacity spectrum was left to the back p"
+      "summary": "The United States just passed the most sweeping energy policy reform in decades, with major implications for the nation’s soaring solar industry. While the Bipartisan American Affordability and Jobs Act (BAAJA) is aimed "
     },
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Mon, 21 Dec 2026 10:30:00 -0600",
+      "time": "Mon, 21 Dec 2026 15:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Russia’s LNG Output Remains Flat at 32.9 Million Tons as EU Ban Looms",
+      "headline": "Big Oil Resists Spending Spree Despite Record 2026 Windfall",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Russia’s LNG production is set to remain flat this year compared to 2025, but Moscow will have to pivot to new export markets after the EU ban on LNG imports takes effect on January 1.  Russia’s production of liquefied n"
+      "summary": "The biggest international oil companies remain cautious about splurging the billions of dollars of extra cash they have amassed in 2026, one of the most turbulent years for global oil markets ever. ExxonMobil, Chevron, B"
+    },
+    {
+      "category": "minerals",
+      "impact": "medium",
+      "time": "Mon, 21 Dec 2026 14:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Can NABEP’s Oil Expansion Help Revive Venezuela?",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Recent production, export, and restoration data offer a way to examine whether Venezuela's recovering oil-sector activity can translate into sustained employment, stronger domestic businesses, and increased public revenu"
     }
   ]
 }
