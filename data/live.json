@@ -1,14 +1,23 @@
 {
-  "generated_at": "2026-12-23T08:27:04.364407+00:00",
+  "generated_at": "2026-12-23T15:56:48.572842+00:00",
   "stories": [
+    {
+      "category": "minerals",
+      "impact": "critical",
+      "time": "Wed, 23 Dec 2026 09:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "China is weighing broad new rare earth export curbs, including an outright ban, to retaliate against U.S. chip legislation that Congress approved on Monday, two people familiar with the matter told Reuters. The discussio"
+    },
     {
       "category": "geo",
       "impact": "critical",
-      "time": "Tue, 22 Dec 2026 15:00:00 -0600",
+      "time": "Wed, 23 Dec 2026 02:40:00 -0600",
       "source": "OilPrice.com",
-      "headline": "OPEC Loses Its Grip on Oil Markets After Iran War",
+      "headline": "IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The year 2026 began with expectations of an oversupplied oil market, where OPEC and the wider OPEC+ group would keep production in check to prevent a price slide. Just two months into 2026, the market was hurled into the"
+      "summary": "The war between the United States and Israel with Iran has created a “new energy world” and will continue to affect the global energy system in 2027 in an even more obvious way, the head of the International Energy Agenc"
     },
     {
       "category": "macro",
@@ -47,15 +56,6 @@
       "summary": "Scheduled economic release."
     },
     {
-      "category": "geo",
-      "impact": "high",
-      "time": "Tue, 22 Dec 2026 23:38:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Crude oil prices moved lower today after President Trump said there were no immediate plans to resume strikes on Iran. At the time of writing, Brent crude was trading at $92.95 per barrel, and West Texas Intermediate was"
-    },
-    {
       "category": "macro",
       "impact": "medium",
       "time": "2026-12-22T10:00:00-05:00",
@@ -85,47 +85,47 @@
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Wed, 23 Dec 2026 01:35:00 -0600",
+      "time": "Wed, 23 Dec 2026 09:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+      "headline": "Suspected Russian Drone Attack Puts Serbia’s Ties With Moscow at Risk",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Woodside Energy has started shipping liquefied gas from the Scarborough LNG project in Western Australia, with the first cargo headed for Japan, Bloomberg reported today, citing a regulatory filing. The facility is worth"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Tue, 22 Dec 2026 19:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Industry Surveys Point To Higher Oil for Longer",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Oil prices are down again on reports about continued growth in exports from the Middle East, and everyone seems to be preparing for a glut—except energy industry executives and banks lending to the industry. They expect "
+      "summary": "Russia is suspected of having used a drone to attack a Serbian ammunition factory close to the capital, Belgrade. The ensuing explosion killed at least 20 people and injured more than 1,700. A New York Times report cites"
     },
     {
       "category": "geo",
       "impact": "medium",
-      "time": "Tue, 22 Dec 2026 18:00:00 -0600",
+      "time": "Wed, 23 Dec 2026 08:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says",
+      "headline": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "As Washington boasts that its naval blockade has choked off Iran's oil exports, Iranian crude is reportedly still slipping out through Iraq, where smugglers spent years blending it with Iraqi oil, forging the paperwork a"
+      "summary": "The current stalemate of “no peace, no war” in the Middle East could escalate if Iran’s oil exports continue to be severely restricted due to the U.S. blockade, according to DBS. Iran has been sneaking oil through unoffi"
     },
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Tue, 22 Dec 2026 16:00:00 -0600",
+      "time": "Wed, 23 Dec 2026 07:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "BAAJA Puts Utilities’ Profit Machine Under Pressure",
+      "headline": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The United States’ new energy permitting reform laws are a double-edged sword for utilities. By speeding up approval timelines and granting the federal government more control over transmission lines crossing state borde"
+      "summary": "Oil exports from the Gulf countries were about 22 million barrels per day (bpd) in the middle of December despite a drop in tanker traffic through the Strait of Hormuz, according to Goldman Sachs.  The mid-December estim"
     },
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Tue, 22 Dec 2026 16:00:00 -0600",
+      "time": "Wed, 23 Dec 2026 06:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "US Petroleum Inventories See Big Gains",
+      "headline": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States rose 2.484 million barrels in the week ending December 18. In the week prior, US crude oil inventories fell 1.432 million b"
+      "summary": "Europe’s benchmark natural gas prices jumped by nearly 2% early on Wednesday in Amsterdam after two LNG carriers were struck near the Strait of Hormuz on Tuesday. The front-month price at the Dutch Title Transfer Facilit"
+    },
+    {
+      "category": "minerals",
+      "impact": "medium",
+      "time": "Wed, 23 Dec 2026 04:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "An oil tanker caught fire early on Wednesday after hitting a naval mine in the Strait of Hormuz in an area restricted by Iran for navigation, the Iranian Navy said in the third such incident it has reported over the past"
     }
   ]
 }
