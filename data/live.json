@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:34:53.289873+00:00",
+  "generated_at": "2026-12-23T08:27:04.364407+00:00",
   "stories": [
     {
       "category": "geo",
@@ -47,6 +47,15 @@
       "summary": "Scheduled economic release."
     },
     {
+      "category": "geo",
+      "impact": "high",
+      "time": "Tue, 22 Dec 2026 23:38:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Crude oil prices moved lower today after President Trump said there were no immediate plans to resume strikes on Iran. At the time of writing, Brent crude was trading at $92.95 per barrel, and West Texas Intermediate was"
+    },
+    {
       "category": "macro",
       "impact": "medium",
       "time": "2026-12-22T10:00:00-05:00",
@@ -72,6 +81,15 @@
       "headline": "JPY Tokyo Core CPI y/y",
       "why": "Scheduled JPY data release — historically moves JPY pairs, yields, and risk sentiment.",
       "summary": "Forecast: 3.2% · Previous: 2.9%"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Wed, 23 Dec 2026 01:35:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Woodside Energy has started shipping liquefied gas from the Scarborough LNG project in Western Australia, with the first cargo headed for Japan, Bloomberg reported today, citing a regulatory filing. The facility is worth"
     },
     {
       "category": "macro",
@@ -108,24 +126,6 @@
       "headline": "US Petroleum Inventories See Big Gains",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States rose 2.484 million barrels in the week ending December 18. In the week prior, US crude oil inventories fell 1.432 million b"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Tue, 22 Dec 2026 14:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Iraq’s Oil Smuggling Crackdown Could Make or Break Its Prime Minister",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Iraq’s Prime Minister Ali Al-Zaidi’s campaign against oil smuggling (and related cross-border smuggling) is about more than stolen petroleum. It is an attempt to protect and recover public revenue, reassert Baghdad’s aut"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Tue, 22 Dec 2026 13:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "American Nuclear Giant Eyes 680 MW Power Plant in Uzbekistan",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "An American firm has confirmed it is laying the groundwork for the construction of at least one small modular nuclear reactor (SMR) plant in Uzbekistan. Executives at Florida-based Holtec International revealed in a stat"
     }
   ]
 }
