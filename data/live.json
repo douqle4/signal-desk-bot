@@ -1,23 +1,14 @@
 {
-  "generated_at": "2026-12-23T15:56:48.572842+00:00",
+  "generated_at": "2026-12-23T21:10:40.330001+00:00",
   "stories": [
     {
       "category": "minerals",
       "impact": "critical",
-      "time": "Wed, 23 Dec 2026 09:30:00 -0600",
+      "time": "Wed, 23 Dec 2026 14:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill",
+      "headline": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "China is weighing broad new rare earth export curbs, including an outright ban, to retaliate against U.S. chip legislation that Congress approved on Monday, two people familiar with the matter told Reuters. The discussio"
-    },
-    {
-      "category": "geo",
-      "impact": "critical",
-      "time": "Wed, 23 Dec 2026 02:40:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The war between the United States and Israel with Iran has created a “new energy world” and will continue to affect the global energy system in 2027 in an even more obvious way, the head of the International Energy Agenc"
+      "summary": "Washington’s latest attempt to curb China’s semiconductor ambitions could backfire spectacularly, with Beijing considering sweeping new rare earth export restrictions that threaten to disrupt Western technology supply ch"
     },
     {
       "category": "macro",
@@ -57,6 +48,15 @@
     },
     {
       "category": "macro",
+      "impact": "high",
+      "time": "Wed, 23 Dec 2026 13:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Russia is on track to collect its lowest annual oil and gas revenue since 2020, despite a 50% surge in Brent crude prices this year. Even a sharp recovery in tax receipts during the final months of 2026 has failed to mak"
+    },
+    {
+      "category": "macro",
       "impact": "medium",
       "time": "2026-12-22T10:00:00-05:00",
       "source": "ForexFactory calendar",
@@ -83,49 +83,49 @@
       "summary": "Forecast: 3.2% · Previous: 2.9%"
     },
     {
-      "category": "macro",
+      "category": "minerals",
       "impact": "medium",
-      "time": "Wed, 23 Dec 2026 09:00:00 -0600",
+      "time": "Wed, 23 Dec 2026 15:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Suspected Russian Drone Attack Puts Serbia’s Ties With Moscow at Risk",
+      "headline": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Russia is suspected of having used a drone to attack a Serbian ammunition factory close to the capital, Belgrade. The ensuing explosion killed at least 20 people and injured more than 1,700. A New York Times report cites"
-    },
-    {
-      "category": "geo",
-      "impact": "medium",
-      "time": "Wed, 23 Dec 2026 08:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The current stalemate of “no peace, no war” in the Middle East could escalate if Iran’s oil exports continue to be severely restricted due to the U.S. blockade, according to DBS. Iran has been sneaking oil through unoffi"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Wed, 23 Dec 2026 07:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Oil exports from the Gulf countries were about 22 million barrels per day (bpd) in the middle of December despite a drop in tanker traffic through the Strait of Hormuz, according to Goldman Sachs.  The mid-December estim"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Wed, 23 Dec 2026 06:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Europe’s benchmark natural gas prices jumped by nearly 2% early on Wednesday in Amsterdam after two LNG carriers were struck near the Strait of Hormuz on Tuesday. The front-month price at the Dutch Title Transfer Facilit"
+      "summary": "The Middle East conflict has shifted expectations of an imminent global LNG oversupply as exports via the Strait of Hormuz remain heavily constrained and threats to shipping intensify with attacks on LNG tankers. What an"
     },
     {
       "category": "minerals",
       "impact": "medium",
-      "time": "Wed, 23 Dec 2026 04:00:00 -0600",
+      "time": "Wed, 23 Dec 2026 13:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+      "headline": "China Makes New Inroads Into Central Asia’s Energy and Mining Sectors",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "An oil tanker caught fire early on Wednesday after hitting a naval mine in the Strait of Hormuz in an area restricted by Iran for navigation, the Iranian Navy said in the third such incident it has reported over the past"
+      "summary": "Construction of the China–Kyrgyzstan–Uzbekistan railway has reached the 20-percent completion point, Kyrgyz Deputy Minister of Transport and Communications Baktyluu Mombekov recently announced. Limited railway operations"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Wed, 23 Dec 2026 12:53:10 -0600",
+      "source": "OilPrice.com",
+      "headline": "U.S. Oil Rig Count Continues to Creep Up",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "The total number of active drilling rigs for oil and gas in the United States rose in the latest reporting period, according to new data that Baker Hughes published Friday. The total rig count in the US is now 614, up 69"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Wed, 23 Dec 2026 11:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Germany's Chemical Industry Braces for a Tougher 2027",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Following a brief reprieve earlier this year, Germany’s chemicals industry expects a more difficult 2027 amid high energy and raw material costs, which are expected to expose the structural weakness of Europe’s chemicals"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Wed, 23 Dec 2026 11:05:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "EIA Shows US Petroleum Inventories Resume Their Climb",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Crude oil inventories in the United States saw an increase of 800,000 barrels during the week ending December 18, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The inc"
     }
   ]
 }
