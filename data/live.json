@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-24T08:26:06.121519+00:00",
+  "generated_at": "2026-12-24T15:51:37.295241+00:00",
   "stories": [
+    {
+      "category": "macro",
+      "impact": "critical",
+      "time": "Thu, 24 Dec 2026 09:08:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply. By Wednesday, sellers were taking some of it back "
+    },
     {
       "category": "macro",
       "impact": "critical",
@@ -92,6 +101,15 @@
       "summary": "Forecast: 3.2% · Previous: 2.9%"
     },
     {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Wed, 23 Dec 2026 19:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Wall Street is split on whether AI revenue will grow fast enough to pay for the data center buildout, which is the trillion-dollar question for future gas demand. The hyperscalers, a group Morningstar counts as including"
+    },
+    {
       "category": "minerals",
       "impact": "medium",
       "time": "Wed, 23 Dec 2026 15:00:00 -0600",
@@ -108,24 +126,6 @@
       "headline": "China Makes New Inroads Into Central Asia’s Energy and Mining Sectors",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "Construction of the China–Kyrgyzstan–Uzbekistan railway has reached the 20-percent completion point, Kyrgyz Deputy Minister of Transport and Communications Baktyluu Mombekov recently announced. Limited railway operations"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Wed, 23 Dec 2026 12:53:10 -0600",
-      "source": "OilPrice.com",
-      "headline": "U.S. Oil Rig Count Continues to Creep Up",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The total number of active drilling rigs for oil and gas in the United States rose in the latest reporting period, according to new data that Baker Hughes published Friday. The total rig count in the US is now 614, up 69"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Wed, 23 Dec 2026 11:30:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Germany's Chemical Industry Braces for a Tougher 2027",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Following a brief reprieve earlier this year, Germany’s chemicals industry expects a more difficult 2027 amid high energy and raw material costs, which are expected to expose the structural weakness of Europe’s chemicals"
     }
   ]
 }
