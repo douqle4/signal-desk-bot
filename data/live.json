@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:42:57.518744+00:00",
+  "generated_at": "2026-12-24T08:26:06.121519+00:00",
   "stories": [
     {
       "category": "macro",
@@ -49,7 +49,7 @@
     {
       "category": "macro",
       "impact": "high",
-      "time": "2026-12-23T20:05:00-05:00",
+      "time": "2026-12-23T22:44:00-05:00",
       "source": "ForexFactory calendar",
       "headline": "JPY BOJ Gov Ueda Speaks",
       "why": "Scheduled JPY data release — historically moves JPY pairs, yields, and risk sentiment.",
