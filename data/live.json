@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:34:48.209436+00:00",
+  "generated_at": "2026-12-26T23:26:16.510383+00:00",
   "stories": [
     {
       "category": "macro",
@@ -9,15 +9,6 @@
       "headline": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply. By Wednesday, sellers were taking some of it back "
-    },
-    {
-      "category": "macro",
-      "impact": "critical",
-      "time": "Wed, 23 Dec 2026 17:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Two months ago, the price of liquefied gas on the Asian spot market topped $30 per million British thermal units, as war-driven supply disruption weighed on market balance. Now, there's talk about a glut and dropping pri"
     },
     {
       "category": "macro",
@@ -81,6 +72,15 @@
       "headline": "JPY Tokyo Core CPI y/y",
       "why": "Scheduled JPY data release — historically moves JPY pairs, yields, and risk sentiment.",
       "summary": "Forecast: 3.2% · Previous: 2.9%"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Sat, 26 Dec 2026 14:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "The Hidden Cost of the World’s Nuclear Revival",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "A nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security. Nuclear energy can provide abundant clean power for sever"
     },
     {
       "category": "minerals",
