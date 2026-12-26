@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:05:48.552537+00:00",
+  "generated_at": "2026-12-26T19:34:48.209436+00:00",
   "stories": [
     {
       "category": "macro",
@@ -83,6 +83,15 @@
       "summary": "Forecast: 3.2% · Previous: 2.9%"
     },
     {
+      "category": "minerals",
+      "impact": "medium",
+      "time": "Sat, 26 Dec 2026 10:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "7 Commodities That Could Choke the Clean Energy Boom",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "We all know that lithium is absolutely critical to the clean energy transition, but it’s far from the only make-or-break critical mineral increasingly upholding the global energy sector. A wide range of obscure metals ar"
+    },
+    {
       "category": "macro",
       "impact": "medium",
       "time": "Fri, 25 Dec 2026 16:00:00 -0600",
@@ -117,15 +126,6 @@
       "headline": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "The contracts signed last week by four Saudi Arabian companies with Hunt International Middle East in Damascus mark the onset of the next key phase in the rebuilding of Syria’s oil, gas, and power infrastructure followin"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Wed, 23 Dec 2026 19:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Wall Street is split on whether AI revenue will grow fast enough to pay for the data center buildout, which is the trillion-dollar question for future gas demand. The hyperscalers, a group Morningstar counts as including"
     }
   ]
 }
