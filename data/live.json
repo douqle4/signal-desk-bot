@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:27:21.792423+00:00",
+  "generated_at": "2026-12-26T01:33:37.646105+00:00",
   "stories": [
     {
       "category": "macro",
@@ -18,15 +18,6 @@
       "headline": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "Two months ago, the price of liquefied gas on the Asian spot market topped $30 per million British thermal units, as war-driven supply disruption weighed on market balance. Now, there's talk about a glut and dropping pri"
-    },
-    {
-      "category": "minerals",
-      "impact": "critical",
-      "time": "Wed, 23 Dec 2026 14:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Washington’s latest attempt to curb China’s semiconductor ambitions could backfire spectacularly, with Beijing considering sweeping new rare earth export restrictions that threaten to disrupt Western technology supply ch"
     },
     {
       "category": "macro",
@@ -90,6 +81,15 @@
       "headline": "JPY Tokyo Core CPI y/y",
       "why": "Scheduled JPY data release — historically moves JPY pairs, yields, and risk sentiment.",
       "summary": "Forecast: 3.2% · Previous: 2.9%"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Fri, 25 Dec 2026 16:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "World’s Largest Wind Farm Begins Operations in North Sea",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "The blades have started turning on the world’s largest wind farm,  located about 74 miles off England’s Norfolk coast. First power was generated from the Hornsea 3 offshore wind farm project, which is jointly owned by De"
     },
     {
       "category": "macro",
