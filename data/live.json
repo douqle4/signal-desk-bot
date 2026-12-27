@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:44:49.145873+00:00",
+  "generated_at": "2026-12-27T09:54:31.651310+00:00",
   "stories": [
     {
       "category": "macro",
@@ -13,65 +13,11 @@
     {
       "category": "macro",
       "impact": "high",
-      "time": "2026-12-23T08:30:00-05:00",
+      "time": "2026-12-30T14:00:00-05:00",
       "source": "ForexFactory calendar",
-      "headline": "CAD GDP m/m",
-      "why": "Scheduled CAD data release — historically moves CAD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 0.2% · Previous: -0.3%"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-23T08:30:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "USD Core PCE Price Index m/m",
+      "headline": "USD FOMC Meeting Minutes",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 0.2% · Previous: 0.3%"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-23T08:30:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "USD Final GDP q/q",
-      "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 4.3% · Previous: 4.3%"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "2026-12-23T22:44:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "JPY BOJ Gov Ueda Speaks",
-      "why": "Scheduled JPY data release — historically moves JPY pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "2026-12-22T10:00:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "USD CB Consumer Confidence",
-      "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 101.6 · Previous: 103.3"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "2026-12-23T08:30:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "USD Final GDP Price Index q/q",
-      "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 1.9% · Previous: 1.9%"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "2026-12-24T18:30:00-05:00",
-      "source": "ForexFactory calendar",
-      "headline": "JPY Tokyo Core CPI y/y",
-      "why": "Scheduled JPY data release — historically moves JPY pairs, yields, and risk sentiment.",
-      "summary": "Forecast: 3.2% · Previous: 2.9%"
     },
     {
       "category": "geo",
@@ -126,6 +72,15 @@
       "headline": "Japan’s Nuclear Comeback Is Running Out of Time",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it. Its nuclear energy goals support the government’s plans for broader decarbonisation. However, several challenge"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Wed, 23 Dec 2026 19:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Wall Street is split on whether AI revenue will grow fast enough to pay for the data center buildout, which is the trillion-dollar question for future gas demand. The hyperscalers, a group Morningstar counts as including"
     }
   ]
 }
