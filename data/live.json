@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:26:16.510383+00:00",
+  "generated_at": "2026-12-27T02:44:49.145873+00:00",
   "stories": [
     {
       "category": "macro",
@@ -74,6 +74,15 @@
       "summary": "Forecast: 3.2% · Previous: 2.9%"
     },
     {
+      "category": "geo",
+      "impact": "medium",
+      "time": "Sat, 26 Dec 2026 18:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.S. majors ExxonMobil "
+    },
+    {
       "category": "macro",
       "impact": "medium",
       "time": "Sat, 26 Dec 2026 14:00:00 -0600",
@@ -117,15 +126,6 @@
       "headline": "Japan’s Nuclear Comeback Is Running Out of Time",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it. Its nuclear energy goals support the government’s plans for broader decarbonisation. However, several challenge"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Thu, 24 Dec 2026 10:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The contracts signed last week by four Saudi Arabian companies with Hunt International Middle East in Damascus mark the onset of the next key phase in the rebuilding of Syria’s oil, gas, and power infrastructure followin"
     }
   ]
 }
