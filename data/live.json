@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:46:37.849245+00:00",
+  "generated_at": "2026-12-28T19:51:18.334314+00:00",
   "stories": [
     {
       "category": "macro",
@@ -13,74 +13,83 @@
     {
       "category": "macro",
       "impact": "high",
-      "time": "Mon, 28 Dec 2026 01:30:00 -0600",
+      "time": "Mon, 28 Dec 2026 13:30:00 -0600",
       "source": "OilPrice.com",
-      "headline": "India’s LPG Imports Could Surge 30% by 2030",
+      "headline": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "India’s imports of liquefied petroleum gas are set for a rise in the coming years, seen reaching 26.3 million tons by 2030 amid growing demand, brokerage DAM Capital has forecast, as cited by the Economic Times. Accordin"
+      "summary": "The U.S. goods trade deficit hit an all-time high of $162.7 billion in November, the same month crude exports from the Gulf Coast slumped as high tanker rates drove away Asian buyers. The gap between the goods the U.S. i"
     },
     {
       "category": "geo",
-      "impact": "medium",
-      "time": "Sun, 27 Dec 2026 23:55:00 -0600",
+      "impact": "high",
+      "time": "Mon, 28 Dec 2026 11:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
+      "headline": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Crude oil prices were little changed on Monday following a Reuters report citing an Iranian government official as saying U.S. Vice President JD Vance had proposed restarting direct peace talks. At the time of writing, B"
-    },
-    {
-      "category": "geo",
-      "impact": "medium",
-      "time": "Sat, 26 Dec 2026 18:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.S. majors ExxonMobil "
+      "summary": "Iran has stepped up its diplomatic engagement with Taliban-controlled Afghanistan, putting aside longstanding rivalries for pragmatism driven by their shared international isolation. Tehran still does not officially reco"
     },
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Sat, 26 Dec 2026 14:00:00 -0600",
+      "time": "2026-12-28T09:30:00-05:00",
+      "source": "ForexFactory calendar",
+      "headline": "USD President Trump Speaks",
+      "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
+      "summary": "Scheduled economic release."
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Mon, 28 Dec 2026 13:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "The Hidden Cost of the World’s Nuclear Revival",
+      "headline": "Where Investors Are Turning in 2027 as Easy AI Profits Dry Up",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "A nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security. Nuclear energy can provide abundant clean power for sever"
+      "summary": "For retail investors, the past two years have been dominated by a global bet on America’s mega-cap technology stocks. But leading fund managers have a different message for 2027. The AI boom may continue, but the era of "
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Mon, 28 Dec 2026 12:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "India Adds Record Renewable Energy Capacity in 2026",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "India has installed a record-high renewable energy capacity in 2026, led by solar power additions, the Indian Ministry of New and Renewable Energy said in its Year-End Review 2026.  India added 51.69 gigawatts (GW) of re"
+    },
+    {
+      "category": "geo",
+      "impact": "medium",
+      "time": "Mon, 28 Dec 2026 12:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "With liquefied natural gas (LNG) having become the world’s top emergency energy supply after Russia invaded Ukraine on 24 February 2022 and U.S. President Donald Trump looking to expedite the rollout of his Abraham Accor"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Mon, 28 Dec 2026 11:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Grid Constraints Threaten UK Truck and Bus Electrification Goals",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Delays to connecting to the grid are stifling the UK’s push to boost heavy transport electrification as transport companies lament years of wait times for grid connections and call on the government to give truck and bus"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Mon, 28 Dec 2026 10:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "The state energy firms of Nigeria and Algeria are progressing work to reach a final investment decision in 2027 on a proposed major Trans-Saharan Gas Pipeline expected to cost $13 billion. NNPC of Nigeria and Algeria’s S"
     },
     {
       "category": "minerals",
       "impact": "medium",
-      "time": "Sat, 26 Dec 2026 10:00:00 -0600",
+      "time": "Mon, 28 Dec 2026 10:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "7 Commodities That Could Choke the Clean Energy Boom",
+      "headline": "Rare Earth Stocks Climb as Trump Lets China Chip Bill Pass",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "We all know that lithium is absolutely critical to the clean energy transition, but it’s far from the only make-or-break critical mineral increasingly upholding the global energy sector. A wide range of obscure metals ar"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Fri, 25 Dec 2026 16:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "World’s Largest Wind Farm Begins Operations in North Sea",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The blades have started turning on the world’s largest wind farm,  located about 74 miles off England’s Norfolk coast. First power was generated from the Hornsea 3 offshore wind farm project, which is jointly owned by De"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Fri, 25 Dec 2026 14:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Nigeria is steadily expanding its oil and gas production while also pursuing long-term ambitions to develop its renewable energy capacity to support a green transition. The government hopes to add value to drilling opera"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Thu, 24 Dec 2026 14:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Japan’s Nuclear Comeback Is Running Out of Time",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it. Its nuclear energy goals support the government’s plans for broader decarbonisation. However, several challenge"
+      "summary": "Shares of Western miners are moving higher in premarket trading in New York after President Trump signaled Sunday that he would allow the Export Controls Modernization Act (ECMA), otherwise known as the Nvidia chip bill,"
     }
   ]
 }
