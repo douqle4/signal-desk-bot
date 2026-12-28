@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-28T01:29:41.233986+00:00",
+  "generated_at": "2026-12-28T08:46:37.849245+00:00",
   "stories": [
-    {
-      "category": "macro",
-      "impact": "critical",
-      "time": "Thu, 24 Dec 2026 09:08:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply. By Wednesday, sellers were taking some of it back "
-    },
     {
       "category": "macro",
       "impact": "high",
@@ -18,6 +9,24 @@
       "headline": "USD FOMC Meeting Minutes",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
+    },
+    {
+      "category": "macro",
+      "impact": "high",
+      "time": "Mon, 28 Dec 2026 01:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "India’s LPG Imports Could Surge 30% by 2030",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "India’s imports of liquefied petroleum gas are set for a rise in the coming years, seen reaching 26.3 million tons by 2030 amid growing demand, brokerage DAM Capital has forecast, as cited by the Economic Times. Accordin"
+    },
+    {
+      "category": "geo",
+      "impact": "medium",
+      "time": "Sun, 27 Dec 2026 23:55:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Crude oil prices were little changed on Monday following a Reuters report citing an Iranian government official as saying U.S. Vice President JD Vance had proposed restarting direct peace talks. At the time of writing, B"
     },
     {
       "category": "geo",
@@ -72,15 +81,6 @@
       "headline": "Japan’s Nuclear Comeback Is Running Out of Time",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it. Its nuclear energy goals support the government’s plans for broader decarbonisation. However, several challenge"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Wed, 23 Dec 2026 19:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Wall Street is split on whether AI revenue will grow fast enough to pay for the data center buildout, which is the trillion-dollar question for future gas demand. The hyperscalers, a group Morningstar counts as including"
     }
   ]
 }
