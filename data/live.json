@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:51:18.334314+00:00",
+  "generated_at": "2026-12-29T02:49:30.131720+00:00",
   "stories": [
     {
       "category": "macro",
@@ -20,15 +20,6 @@
       "summary": "The U.S. goods trade deficit hit an all-time high of $162.7 billion in November, the same month crude exports from the Gulf Coast slumped as high tanker rates drove away Asian buyers. The gap between the goods the U.S. i"
     },
     {
-      "category": "geo",
-      "impact": "high",
-      "time": "Mon, 28 Dec 2026 11:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Iran has stepped up its diplomatic engagement with Taliban-controlled Afghanistan, putting aside longstanding rivalries for pragmatism driven by their shared international isolation. Tehran still does not officially reco"
-    },
-    {
       "category": "macro",
       "impact": "medium",
       "time": "2026-12-28T09:30:00-05:00",
@@ -36,6 +27,42 @@
       "headline": "USD President Trump Speaks",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Mon, 28 Dec 2026 18:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Is Greece Europe’s Last Great Gas Exploration Frontier?",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "At a time when the commercial attractiveness of developing Europe’s own natural gas resources is at its highest in years, one of the continent’s most ambitious offshore exploration campaigns appears to be losing the inte"
+    },
+    {
+      "category": "geo",
+      "impact": "medium",
+      "time": "Mon, 28 Dec 2026 17:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Why Iraq Won't Leave OPEC in 2027",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Iraq was turned down by Saudi Arabia when it asked for a bigger quota, came out of November's OPEC+ meeting without one, and was reported a day later to be considering a walkout, which its own oil ministry denied. Baghda"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Mon, 28 Dec 2026 16:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "The last two cargoes of liquefied natural gas from Novatek’s Yamal LNG facility have left Russia and are en route to the European Union in what would be the last deliveries of Russian LNG to the bloc before a ban enters "
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Mon, 28 Dec 2026 14:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Residents in South America’s southernmost region, Patagonia, hope that the megaproject to bring natural gas from Argentina’s giant Vaca Muerta shale play to international markets will benefit local industry and infrastru"
     },
     {
       "category": "macro",
@@ -63,33 +90,6 @@
       "headline": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "With liquefied natural gas (LNG) having become the world’s top emergency energy supply after Russia invaded Ukraine on 24 February 2022 and U.S. President Donald Trump looking to expedite the rollout of his Abraham Accor"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Mon, 28 Dec 2026 11:30:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Grid Constraints Threaten UK Truck and Bus Electrification Goals",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Delays to connecting to the grid are stifling the UK’s push to boost heavy transport electrification as transport companies lament years of wait times for grid connections and call on the government to give truck and bus"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Mon, 28 Dec 2026 10:30:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The state energy firms of Nigeria and Algeria are progressing work to reach a final investment decision in 2027 on a proposed major Trans-Saharan Gas Pipeline expected to cost $13 billion. NNPC of Nigeria and Algeria’s S"
-    },
-    {
-      "category": "minerals",
-      "impact": "medium",
-      "time": "Mon, 28 Dec 2026 10:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Rare Earth Stocks Climb as Trump Lets China Chip Bill Pass",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Shares of Western miners are moving higher in premarket trading in New York after President Trump signaled Sunday that he would allow the Export Controls Modernization Act (ECMA), otherwise known as the Nvidia chip bill,"
     }
   ]
 }
