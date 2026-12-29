@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-29T02:49:30.131720+00:00",
+  "generated_at": "2026-12-29T10:32:37.725402+00:00",
   "stories": [
+    {
+      "category": "macro",
+      "impact": "critical",
+      "time": "Tue, 29 Dec 2026 03:45:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Experts Question Trump’s Claim That Cuba Threatened U.S. Oil Refineries",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Experts are questioning the Trump Administration’s rationale behind Monday’s strikes on Cuba, while Democrats vow to restrict the war powers of the American President when they take control of Congress next week. The Whi"
+    },
     {
       "category": "macro",
       "impact": "high",
@@ -12,21 +21,39 @@
     },
     {
       "category": "macro",
-      "impact": "high",
-      "time": "Mon, 28 Dec 2026 13:30:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The U.S. goods trade deficit hit an all-time high of $162.7 billion in November, the same month crude exports from the Gulf Coast slumped as high tanker rates drove away Asian buyers. The gap between the goods the U.S. i"
-    },
-    {
-      "category": "macro",
       "impact": "medium",
       "time": "2026-12-28T09:30:00-05:00",
       "source": "ForexFactory calendar",
       "headline": "USD President Trump Speaks",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
+    },
+    {
+      "category": "minerals",
+      "impact": "medium",
+      "time": "Tue, 29 Dec 2026 02:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Argentina Set to Resume Oil Imports Despite Record Production",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "An Argentinian refinery will receive a 350,000-barrel cargo of Brazilian Sergipano heavy crude in February in what appears to be a restart of heavy oil imports amid declining domestic production, Bloomberg has reported, "
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Tue, 29 Dec 2026 01:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "A Qatari LNG carrier has become the latest vessel to suffer damage in the Strait of Hormuz, with media reporting that the Bu Samra was hit by multiple unidentified objects, as confirmed by Qatar Gas Transport Company, th"
+    },
+    {
+      "category": "minerals",
+      "impact": "medium",
+      "time": "Tue, 29 Dec 2026 00:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Crude oil prices moved higher today after two new attacks on tankers in the Strait of Hormuz and a report of an Iranian naval drone that was destroyed by U.S. forces on suspicion of attempting to lay mines in the strait."
     },
     {
       "category": "macro",
@@ -63,33 +90,6 @@
       "headline": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "Residents in South America’s southernmost region, Patagonia, hope that the megaproject to bring natural gas from Argentina’s giant Vaca Muerta shale play to international markets will benefit local industry and infrastru"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Mon, 28 Dec 2026 13:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Where Investors Are Turning in 2027 as Easy AI Profits Dry Up",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "For retail investors, the past two years have been dominated by a global bet on America’s mega-cap technology stocks. But leading fund managers have a different message for 2027. The AI boom may continue, but the era of "
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Mon, 28 Dec 2026 12:30:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "India Adds Record Renewable Energy Capacity in 2026",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "India has installed a record-high renewable energy capacity in 2026, led by solar power additions, the Indian Ministry of New and Renewable Energy said in its Year-End Review 2026.  India added 51.69 gigawatts (GW) of re"
-    },
-    {
-      "category": "geo",
-      "impact": "medium",
-      "time": "Mon, 28 Dec 2026 12:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "With liquefied natural gas (LNG) having become the world’s top emergency energy supply after Russia invaded Ukraine on 24 February 2022 and U.S. President Donald Trump looking to expedite the rollout of his Abraham Accor"
     }
   ]
 }
