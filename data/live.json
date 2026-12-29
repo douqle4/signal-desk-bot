@@ -1,14 +1,23 @@
 {
-  "generated_at": "2026-12-29T10:32:37.725402+00:00",
+  "generated_at": "2026-12-29T18:36:13.848882+00:00",
   "stories": [
     {
       "category": "macro",
       "impact": "critical",
-      "time": "Tue, 29 Dec 2026 03:45:00 -0600",
+      "time": "Tue, 29 Dec 2026 11:30:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Experts Question Trump’s Claim That Cuba Threatened U.S. Oil Refineries",
+      "headline": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Experts are questioning the Trump Administration’s rationale behind Monday’s strikes on Cuba, while Democrats vow to restrict the war powers of the American President when they take control of Congress next week. The Whi"
+      "summary": "Some Russian crude is now selling for less than $50 a barrel, despite Brent trading near $90, putting more pressure on Moscow's ability to finance its war in Ukraine. Oil and gas revenues are already headed for their low"
+    },
+    {
+      "category": "geo",
+      "impact": "critical",
+      "time": "Tue, 29 Dec 2026 11:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "How Long Could Cuba Hold Out Against a US Invasion?",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Much like the buildup to US military operations in Venezuela, which essentially ended Nicolás Maduro's illegitimate presidency overnight, there has been a parade of doomsday predictions made by pro-Cuba elements in the e"
     },
     {
       "category": "macro",
@@ -21,6 +30,33 @@
     },
     {
       "category": "macro",
+      "impact": "high",
+      "time": "Tue, 29 Dec 2026 10:15:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Hormuz Tensions Keep Brent Above $90 Into Year-End",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Persistent drone strikes in the Strait of Hormuz limited Brent’s downside in thin holiday trading as oil markets largely shrugged off Trump’s attack on Cuba. Russia’s LNG Turns East as Europe Shuts the Door to Moscow - T"
+    },
+    {
+      "category": "macro",
+      "impact": "high",
+      "time": "Tue, 29 Dec 2026 09:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "The economy of the United Arab Emirates (UAE) is set to grow by 9.4% in 2027, rebounding from expected real GDP growth of 1.3% in 2026, amid rising oil production and strengthening non-oil activity, the central bank CBUA"
+    },
+    {
+      "category": "geo",
+      "impact": "high",
+      "time": "Tue, 29 Dec 2026 09:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Why Trump Is Taking Aim at Cuba’s Drone Arsenal",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "US strikes against Cuba have marked a dramatic escalation in Washington’s campaign against the Caribbean island’s communist government, with the Trump administration signaling that military pressure could continue until "
+    },
+    {
+      "category": "macro",
       "impact": "medium",
       "time": "2026-12-28T09:30:00-05:00",
       "source": "ForexFactory calendar",
@@ -29,67 +65,31 @@
       "summary": "Scheduled economic release."
     },
     {
-      "category": "minerals",
-      "impact": "medium",
-      "time": "Tue, 29 Dec 2026 02:30:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Argentina Set to Resume Oil Imports Despite Record Production",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "An Argentinian refinery will receive a 350,000-barrel cargo of Brazilian Sergipano heavy crude in February in what appears to be a restart of heavy oil imports amid declining domestic production, Bloomberg has reported, "
-    },
-    {
       "category": "macro",
       "impact": "medium",
-      "time": "Tue, 29 Dec 2026 01:30:00 -0600",
+      "time": "Tue, 29 Dec 2026 12:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+      "headline": "The Trillion-Dollar Race to Fix the World’s Power Grids",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "A Qatari LNG carrier has become the latest vessel to suffer damage in the Strait of Hormuz, with media reporting that the Bu Samra was hit by multiple unidentified objects, as confirmed by Qatar Gas Transport Company, th"
+      "summary": "Electrical grids around the globe continue to suffer from transmission losses due to inefficiencies and underinvestment in upgrades, resulting in significant power losses during delivery. Transmission losses are the elec"
     },
     {
       "category": "minerals",
       "impact": "medium",
-      "time": "Tue, 29 Dec 2026 00:30:00 -0600",
+      "time": "Tue, 29 Dec 2026 10:30:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+      "headline": "Dangote Refinery Increasingly Relies on Domestic Nigerian Crude",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Crude oil prices moved higher today after two new attacks on tankers in the Strait of Hormuz and a report of an Iranian naval drone that was destroyed by U.S. forces on suspicion of attempting to lay mines in the strait."
+      "summary": "The Dangote refinery in Nigeria, Africa’s newest and largest by capacity, is increasingly relying on domestically sourced crude oil, the latest data by the Nigerian Midstream and Downstream Petroleum Regulatory Authority"
     },
     {
-      "category": "macro",
+      "category": "minerals",
       "impact": "medium",
-      "time": "Mon, 28 Dec 2026 18:00:00 -0600",
+      "time": "Tue, 29 Dec 2026 08:30:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Is Greece Europe’s Last Great Gas Exploration Frontier?",
+      "headline": "UK Urged to Boost Battery Recycling to Source Critical Minerals",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "At a time when the commercial attractiveness of developing Europe’s own natural gas resources is at its highest in years, one of the continent’s most ambitious offshore exploration campaigns appears to be losing the inte"
-    },
-    {
-      "category": "geo",
-      "impact": "medium",
-      "time": "Mon, 28 Dec 2026 17:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Why Iraq Won't Leave OPEC in 2027",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Iraq was turned down by Saudi Arabia when it asked for a bigger quota, came out of November's OPEC+ meeting without one, and was reported a day later to be considering a walkout, which its own oil ministry denied. Baghda"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Mon, 28 Dec 2026 16:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The last two cargoes of liquefied natural gas from Novatek’s Yamal LNG facility have left Russia and are en route to the European Union in what would be the last deliveries of Russian LNG to the bloc before a ban enters "
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Mon, 28 Dec 2026 14:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Residents in South America’s southernmost region, Patagonia, hope that the megaproject to bring natural gas from Argentina’s giant Vaca Muerta shale play to international markets will benefit local industry and infrastru"
+      "summary": "The UK needs to start stockpiling black mass from shredded discarded lithium-ion batteries to help domestic battery recyclers source the critical minerals, an executive at the UK’s Recyclus Group told the Financial Times"
     }
   ]
 }
