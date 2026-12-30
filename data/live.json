@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:12:57.449121+00:00",
+  "generated_at": "2026-12-30T07:00:32.513169+00:00",
   "stories": [
     {
       "category": "macro",
@@ -58,6 +58,15 @@
     {
       "category": "macro",
       "impact": "medium",
+      "time": "Wed, 30 Dec 2026 00:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Crude oil prices ticked lower today, following the latest weekly inventory estimate by the American Petroleum Institute, which showed on Tuesday a sizable build of 8.5 million barrels, trumping continued attacks on tanke"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
       "time": "Tue, 29 Dec 2026 17:00:00 -0600",
       "source": "OilPrice.com",
       "headline": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
@@ -81,15 +90,6 @@
       "headline": "Colombia Turns to More Imported LNG as Domestic Production Falls",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "Frontera Energy and Excelerate Energy finalized agreements Tuesday to bring a floating LNG import vessel to Colombia's Puerto Bahía terminal, with commercial operations expected to begin in February 2027. Colombia is inc"
-    },
-    {
-      "category": "minerals",
-      "impact": "medium",
-      "time": "Tue, 29 Dec 2026 14:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Renewables Are Cutting Power Prices, but Europe Still Has a Gas Problem",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Europe has spent years arguing about whether renewable electricity is cheap while repeatedly allowing expensive gas to determine what much of its electricity costs. Those are different questions. Wind and solar can reduc"
     }
   ]
 }
