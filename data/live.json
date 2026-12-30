@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:00:32.513169+00:00",
+  "generated_at": "2026-12-30T15:27:28.286776+00:00",
   "stories": [
     {
       "category": "macro",
@@ -9,15 +9,6 @@
       "headline": "Can Saudi Arabia Secure a Houthi Truce in 2027?",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "Saudi Arabia needs to recover some of the leverage it has lost to the Houthis before it negotiates a truce, and it is preparing for its war in Yemen to last well into 2027. In November, Saudi officials briefed Western of"
-    },
-    {
-      "category": "geo",
-      "impact": "critical",
-      "time": "Tue, 29 Dec 2026 15:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Energy importers have paid $680 billion more on buying crude oil, natural gas, and fuels this year as the Iran war and the crippled Russian refining capacity hiked benchmark oil and gas prices to 2022 highs and fuel pric"
     },
     {
       "category": "macro",
@@ -31,20 +22,11 @@
     {
       "category": "macro",
       "impact": "high",
-      "time": "Tue, 29 Dec 2026 16:00:00 -0600",
+      "time": "Wed, 30 Dec 2026 02:15:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
+      "headline": "LNG Tankers Change Course After Trump’s Strikes on Cuba",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The U.S. strikes on Cuba this Monday prompted a brief spike in oil prices due to the potential for escalation. According to President Trump himself, the strikes aimed at eliminating Cuban drone capabilities without prese"
-    },
-    {
-      "category": "macro",
-      "impact": "high",
-      "time": "Tue, 29 Dec 2026 14:39:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Yemen's Houthis announced Tuesday that Saudi coalition forces carried out a mass casualty strike on a key Red Sea port Monday evening. The casualty toll has soared throughout the day amid a large local emergency response"
+      "summary": "Two liquefied natural gas carriers sailing to the Florida Straits changed course earlier this week, now en route to the Yucatan Channel, according to Kpler data cited by MarineTraffic. The re-routing took place after the"
     },
     {
       "category": "macro",
@@ -58,38 +40,56 @@
     {
       "category": "macro",
       "impact": "medium",
+      "time": "Wed, 30 Dec 2026 09:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Russia launched attacks on Ukraine overnight, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire was due to begin and another prisoner-of-war (POW) exchange between th"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Wed, 30 Dec 2026 07:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Europe's Gas Prices Sink to Their Lowest Level Since August",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Europe’s benchmark natural gas prices on Wednesday fell to the lowest level since mid-August as forecasts of warmer weather with only a brief cold spell in the coming days combine with strong U.S. LNG inflows into Europe"
+    },
+    {
+      "category": "geo",
+      "impact": "medium",
+      "time": "Wed, 30 Dec 2026 04:45:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "The Iran-backed Houthis in Yemen have claimed attacks on energy facilities in Saudi Arabia and warned that all Saudi ports on the Red Sea could become a “theatre of military operations”, amid ongoing hostilities and thre"
+    },
+    {
+      "category": "geo",
+      "impact": "medium",
+      "time": "Wed, 30 Dec 2026 03:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Two oil tankers that had used a route through the Strait of Hormuz without authorization from Iran exploded early on Wednesday, local time, the Islamic Revolutionary Guard Corps (IRGC) Navy said. One of the tankers explo"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Wed, 30 Dec 2026 01:15:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "India’s Oil Refiners Could Derail the Rupee’s Recovery",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "The Indian central bank has granted state oil refiners greater access to the open foreign exchange market, covering most of their U.S. dollar needs, Reuters reported today, citing unnamed sources familiar with the matter"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
       "time": "Wed, 30 Dec 2026 00:00:00 -0600",
       "source": "OilPrice.com",
       "headline": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "Crude oil prices ticked lower today, following the latest weekly inventory estimate by the American Petroleum Institute, which showed on Tuesday a sizable build of 8.5 million barrels, trumping continued attacks on tanke"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Tue, 29 Dec 2026 17:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Following the 3 January removal of President Nicolás Maduro, the resuscitation of Venezuela’s oil and gas sector has stood front and centre in U.S. President Donald Trump’s vision of an ‘Americas’ bloc that operates dire"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Tue, 29 Dec 2026 16:19:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "API Sees US Crude Inventories Surging",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States jumped by 8.5 million barrels in the week ending December 25. In the week prior, US crude oil inventories rose 2.484 millio"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Tue, 29 Dec 2026 14:30:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Colombia Turns to More Imported LNG as Domestic Production Falls",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Frontera Energy and Excelerate Energy finalized agreements Tuesday to bring a floating LNG import vessel to Colombia's Puerto Bahía terminal, with commercial operations expected to begin in February 2027. Colombia is inc"
     }
   ]
 }
