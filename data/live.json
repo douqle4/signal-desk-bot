@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-29T18:36:13.848882+00:00",
+  "generated_at": "2026-12-30T00:12:57.449121+00:00",
   "stories": [
     {
       "category": "macro",
       "impact": "critical",
-      "time": "Tue, 29 Dec 2026 11:30:00 -0600",
+      "time": "Tue, 29 Dec 2026 18:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
+      "headline": "Can Saudi Arabia Secure a Houthi Truce in 2027?",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Some Russian crude is now selling for less than $50 a barrel, despite Brent trading near $90, putting more pressure on Moscow's ability to finance its war in Ukraine. Oil and gas revenues are already headed for their low"
+      "summary": "Saudi Arabia needs to recover some of the leverage it has lost to the Houthis before it negotiates a truce, and it is preparing for its war in Yemen to last well into 2027. In November, Saudi officials briefed Western of"
     },
     {
       "category": "geo",
       "impact": "critical",
-      "time": "Tue, 29 Dec 2026 11:00:00 -0600",
+      "time": "Tue, 29 Dec 2026 15:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "How Long Could Cuba Hold Out Against a US Invasion?",
+      "headline": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Much like the buildup to US military operations in Venezuela, which essentially ended Nicolás Maduro's illegitimate presidency overnight, there has been a parade of doomsday predictions made by pro-Cuba elements in the e"
+      "summary": "Energy importers have paid $680 billion more on buying crude oil, natural gas, and fuels this year as the Iran war and the crippled Russian refining capacity hiked benchmark oil and gas prices to 2022 highs and fuel pric"
     },
     {
       "category": "macro",
@@ -31,29 +31,20 @@
     {
       "category": "macro",
       "impact": "high",
-      "time": "Tue, 29 Dec 2026 10:15:00 -0600",
+      "time": "Tue, 29 Dec 2026 16:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Hormuz Tensions Keep Brent Above $90 Into Year-End",
+      "headline": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Persistent drone strikes in the Strait of Hormuz limited Brent’s downside in thin holiday trading as oil markets largely shrugged off Trump’s attack on Cuba. Russia’s LNG Turns East as Europe Shuts the Door to Moscow - T"
+      "summary": "The U.S. strikes on Cuba this Monday prompted a brief spike in oil prices due to the potential for escalation. According to President Trump himself, the strikes aimed at eliminating Cuban drone capabilities without prese"
     },
     {
       "category": "macro",
       "impact": "high",
-      "time": "Tue, 29 Dec 2026 09:30:00 -0600",
+      "time": "Tue, 29 Dec 2026 14:39:00 -0600",
       "source": "OilPrice.com",
-      "headline": "UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps",
+      "headline": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The economy of the United Arab Emirates (UAE) is set to grow by 9.4% in 2027, rebounding from expected real GDP growth of 1.3% in 2026, amid rising oil production and strengthening non-oil activity, the central bank CBUA"
-    },
-    {
-      "category": "geo",
-      "impact": "high",
-      "time": "Tue, 29 Dec 2026 09:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Why Trump Is Taking Aim at Cuba’s Drone Arsenal",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "US strikes against Cuba have marked a dramatic escalation in Washington’s campaign against the Caribbean island’s communist government, with the Trump administration signaling that military pressure could continue until "
+      "summary": "Yemen's Houthis announced Tuesday that Saudi coalition forces carried out a mass casualty strike on a key Red Sea port Monday evening. The casualty toll has soared throughout the day amid a large local emergency response"
     },
     {
       "category": "macro",
@@ -67,29 +58,38 @@
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Tue, 29 Dec 2026 12:00:00 -0600",
+      "time": "Tue, 29 Dec 2026 17:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "The Trillion-Dollar Race to Fix the World’s Power Grids",
+      "headline": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Electrical grids around the globe continue to suffer from transmission losses due to inefficiencies and underinvestment in upgrades, resulting in significant power losses during delivery. Transmission losses are the elec"
+      "summary": "Following the 3 January removal of President Nicolás Maduro, the resuscitation of Venezuela’s oil and gas sector has stood front and centre in U.S. President Donald Trump’s vision of an ‘Americas’ bloc that operates dire"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Tue, 29 Dec 2026 16:19:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "API Sees US Crude Inventories Surging",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States jumped by 8.5 million barrels in the week ending December 25. In the week prior, US crude oil inventories rose 2.484 millio"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Tue, 29 Dec 2026 14:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Colombia Turns to More Imported LNG as Domestic Production Falls",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Frontera Energy and Excelerate Energy finalized agreements Tuesday to bring a floating LNG import vessel to Colombia's Puerto Bahía terminal, with commercial operations expected to begin in February 2027. Colombia is inc"
     },
     {
       "category": "minerals",
       "impact": "medium",
-      "time": "Tue, 29 Dec 2026 10:30:00 -0600",
+      "time": "Tue, 29 Dec 2026 14:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Dangote Refinery Increasingly Relies on Domestic Nigerian Crude",
+      "headline": "Renewables Are Cutting Power Prices, but Europe Still Has a Gas Problem",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The Dangote refinery in Nigeria, Africa’s newest and largest by capacity, is increasingly relying on domestically sourced crude oil, the latest data by the Nigerian Midstream and Downstream Petroleum Regulatory Authority"
-    },
-    {
-      "category": "minerals",
-      "impact": "medium",
-      "time": "Tue, 29 Dec 2026 08:30:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "UK Urged to Boost Battery Recycling to Source Critical Minerals",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The UK needs to start stockpiling black mass from shredded discarded lithium-ion batteries to help domestic battery recyclers source the critical minerals, an executive at the UK’s Recyclus Group told the Financial Times"
+      "summary": "Europe has spent years arguing about whether renewable electricity is cheap while repeatedly allowing expensive gas to determine what much of its electricity costs. Those are different questions. Wind and solar can reduc"
     }
   ]
 }
