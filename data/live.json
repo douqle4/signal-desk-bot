@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-30T15:27:28.286776+00:00",
+  "generated_at": "2026-12-30T21:36:31.093147+00:00",
   "stories": [
-    {
-      "category": "macro",
-      "impact": "critical",
-      "time": "Tue, 29 Dec 2026 18:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Can Saudi Arabia Secure a Houthi Truce in 2027?",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Saudi Arabia needs to recover some of the leverage it has lost to the Houthis before it negotiates a truce, and it is preparing for its war in Yemen to last well into 2027. In November, Saudi officials briefed Western of"
-    },
     {
       "category": "macro",
       "impact": "high",
@@ -22,11 +13,11 @@
     {
       "category": "macro",
       "impact": "high",
-      "time": "Wed, 30 Dec 2026 02:15:00 -0600",
+      "time": "Wed, 30 Dec 2026 11:30:00 -0600",
       "source": "OilPrice.com",
-      "headline": "LNG Tankers Change Course After Trump’s Strikes on Cuba",
+      "headline": "Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Two liquefied natural gas carriers sailing to the Florida Straits changed course earlier this week, now en route to the Yucatan Channel, according to Kpler data cited by MarineTraffic. The re-routing took place after the"
+      "summary": "Petrobras has raised output at Brazil's pre-salt Mero field above 800,000 barrels a day, two months after scheduled shutdowns there ended a four-month run of national production records. Mero, the country's third-largest"
     },
     {
       "category": "macro",
@@ -40,56 +31,65 @@
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Wed, 30 Dec 2026 09:00:00 -0600",
+      "time": "Wed, 30 Dec 2026 14:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
+      "headline": "China’s Diesel Exports Set for 40% Jump in January",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Russia launched attacks on Ukraine overnight, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire was due to begin and another prisoner-of-war (POW) exchange between th"
+      "summary": "China is expected to boost its diesel exports by at least 40% in January from December as export margins remain robust and domestic diesel stocks have started to build in recent weeks, traders and industry analysts have "
+    },
+    {
+      "category": "chips",
+      "impact": "medium",
+      "time": "Wed, 30 Dec 2026 13:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "China Challenges U.S. AI Dominance With New Global Organization",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "China has closed out 2026 by building up an organization designed to help Beijing attain global leadership in AI development. The World Artificial Intelligence Cooperation Organization (WAICO), officially minted this pas"
     },
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Wed, 30 Dec 2026 07:30:00 -0600",
+      "time": "Wed, 30 Dec 2026 12:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Europe's Gas Prices Sink to Their Lowest Level Since August",
+      "headline": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Europe’s benchmark natural gas prices on Wednesday fell to the lowest level since mid-August as forecasts of warmer weather with only a brief cold spell in the coming days combine with strong U.S. LNG inflows into Europe"
+      "summary": "Russia's largest Arctic LNG plant loaded a third fewer cargoes last week than a year earlier, days before the European Union shuts it out of its biggest market. Yamal LNG loaded four cargoes in the week to December 27, d"
     },
     {
-      "category": "geo",
+      "category": "chips",
       "impact": "medium",
-      "time": "Wed, 30 Dec 2026 04:45:00 -0600",
+      "time": "Wed, 30 Dec 2026 11:00:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
+      "headline": "Recruitment Giant Warns AI Is ‘Devouring’ British Jobs",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The Iran-backed Houthis in Yemen have claimed attacks on energy facilities in Saudi Arabia and warned that all Saudi ports on the Red Sea could become a “theatre of military operations”, amid ongoing hostilities and thre"
-    },
-    {
-      "category": "geo",
-      "impact": "medium",
-      "time": "Wed, 30 Dec 2026 03:30:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Two oil tankers that had used a route through the Strait of Hormuz without authorization from Iran exploded early on Wednesday, local time, the Islamic Revolutionary Guard Corps (IRGC) Navy said. One of the tankers explo"
+      "summary": "UK jobs are being “devoured” by artificial intelligence as more sectors are being affected than previously expected, the boss of the country’s biggest recruitment firm has warned. Speaking to the BBC’s Today Programme on"
     },
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Wed, 30 Dec 2026 01:15:00 -0600",
+      "time": "Wed, 30 Dec 2026 10:30:00 -0600",
       "source": "OilPrice.com",
-      "headline": "India’s Oil Refiners Could Derail the Rupee’s Recovery",
+      "headline": "Germany Faces Daily Attacks on Its Grids",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The Indian central bank has granted state oil refiners greater access to the open foreign exchange market, covering most of their U.S. dollar needs, Reuters reported today, citing unnamed sources familiar with the matter"
+      "summary": "German grid operators face attempts at cyber and physical attacks on their assets every day, which has become the new normal, the top executive of the biggest grid operator in Germany told the Financial Times, amid growi"
     },
     {
       "category": "macro",
       "impact": "medium",
-      "time": "Wed, 30 Dec 2026 00:00:00 -0600",
+      "time": "Wed, 30 Dec 2026 09:56:00 -0600",
       "source": "OilPrice.com",
-      "headline": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
+      "headline": "US Petroleum Inventories See Major Growth As Year Ends",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Crude oil prices ticked lower today, following the latest weekly inventory estimate by the American Petroleum Institute, which showed on Tuesday a sizable build of 8.5 million barrels, trumping continued attacks on tanke"
+      "summary": "Crude oil inventories in the United States saw an increase of 5 million barrels during the week ending December 25, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The i"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Wed, 30 Dec 2026 09:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Nigeria’s crude oil and condensate production has increased by 1% over the past year, averaging 1.66 million barrels per day (bpd) year to date, the Nigerian Upstream Petroleum Regulatory Commission (NUPRC) said in its o"
     }
   ]
 }
