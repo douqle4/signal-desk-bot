@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:44:02.359830+00:00",
+  "generated_at": "2026-12-31T23:14:52.376368+00:00",
   "stories": [
     {
       "category": "macro",
@@ -18,6 +18,15 @@
       "headline": "USD FOMC Meeting Minutes",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
+    },
+    {
+      "category": "geo",
+      "impact": "high",
+      "time": "Thu, 31 Dec 2026 16:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "U.S. auto industry leaders are joining their Canadian counterparts in warning that President Donald Trump’s proposed tariff increases could severely disrupt manufacturing on both sides of the border, according to CBC. Tr"
     },
     {
       "category": "geo",
@@ -81,15 +90,6 @@
       "headline": "China Challenges U.S. AI Dominance With New Global Organization",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "China has closed out 2026 by building up an organization designed to help Beijing attain global leadership in AI development. The World Artificial Intelligence Cooperation Organization (WAICO), officially minted this pas"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Wed, 30 Dec 2026 12:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Russia's largest Arctic LNG plant loaded a third fewer cargoes last week than a year earlier, days before the European Union shuts it out of its biggest market. Yamal LNG loaded four cargoes in the week to December 27, d"
     }
   ]
 }
