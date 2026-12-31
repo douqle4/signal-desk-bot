@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:15:34.604124+00:00",
+  "generated_at": "2026-12-31T09:44:19.130011+00:00",
   "stories": [
     {
       "category": "macro",
@@ -9,6 +9,15 @@
       "headline": "USD FOMC Meeting Minutes",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
+    },
+    {
+      "category": "geo",
+      "impact": "high",
+      "time": "Thu, 31 Dec 2026 03:28:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Oil prices climbed more than 5% on Thursday, the last trading day of 2026, after reports that President Donald Trump is considering a return to major military strikes on Iran. Brent crude rose $4.70, or 5.57%, to $89.02 "
     },
     {
       "category": "macro",
@@ -27,6 +36,15 @@
       "headline": "USD President Trump Speaks",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Thu, 31 Dec 2026 03:30:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "U.S. Rig Count Posts First Annual Gain Since 2022",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "The number of active drilling rigs for oil and gas in the United States remained the same during the latest reporting period, according to data that Baker Hughes published Wednesday in its final report of the year. The t"
     },
     {
       "category": "geo",
@@ -72,24 +90,6 @@
       "headline": "Recruitment Giant Warns AI Is ‘Devouring’ British Jobs",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "UK jobs are being “devoured” by artificial intelligence as more sectors are being affected than previously expected, the boss of the country’s biggest recruitment firm has warned. Speaking to the BBC’s Today Programme on"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Wed, 30 Dec 2026 10:30:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Germany Faces Daily Attacks on Its Grids",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "German grid operators face attempts at cyber and physical attacks on their assets every day, which has become the new normal, the top executive of the biggest grid operator in Germany told the Financial Times, amid growi"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Wed, 30 Dec 2026 09:56:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "US Petroleum Inventories See Major Growth As Year Ends",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Crude oil inventories in the United States saw an increase of 5 million barrels during the week ending December 25, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The i"
     }
   ]
 }
