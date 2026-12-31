@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:36:31.093147+00:00",
+  "generated_at": "2026-12-31T02:15:34.604124+00:00",
   "stories": [
     {
       "category": "macro",
@@ -27,6 +27,15 @@
       "headline": "USD President Trump Speaks",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
+    },
+    {
+      "category": "geo",
+      "impact": "medium",
+      "time": "Wed, 30 Dec 2026 18:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.S. majors ExxonMobil "
     },
     {
       "category": "macro",
@@ -81,15 +90,6 @@
       "headline": "US Petroleum Inventories See Major Growth As Year Ends",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "Crude oil inventories in the United States saw an increase of 5 million barrels during the week ending December 25, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The i"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Wed, 30 Dec 2026 09:30:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Nigeria’s crude oil and condensate production has increased by 1% over the past year, averaging 1.66 million barrels per day (bpd) year to date, the Nigerian Upstream Petroleum Regulatory Commission (NUPRC) said in its o"
     }
   ]
 }
