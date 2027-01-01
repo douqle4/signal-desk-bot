@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:21:20.125757+00:00",
+  "generated_at": "2027-01-01T20:16:38.862504+00:00",
   "stories": [
     {
       "category": "macro",
@@ -58,6 +58,15 @@
     {
       "category": "macro",
       "impact": "medium",
+      "time": "Fri, 01 Jan 2027 12:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "Mexico is getting on track to expand its renewable energy capacity, but after spending the last few years focusing mainly on oil and gas development, the Latin American country is now playing catch-up with several other "
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
       "time": "Thu, 31 Dec 2026 18:00:00 -0600",
       "source": "OilPrice.com",
       "headline": "Libya’s Oil Revival Faces a Crisis of Confidence",
@@ -81,15 +90,6 @@
       "headline": "U.S. Rig Count Posts First Annual Gain Since 2022",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "The number of active drilling rigs for oil and gas in the United States remained the same during the latest reporting period, according to data that Baker Hughes published Wednesday in its final report of the year. The t"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Wed, 30 Dec 2026 14:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "China’s Diesel Exports Set for 40% Jump in January",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "China is expected to boost its diesel exports by at least 40% in January from December as export margins remain robust and domestic diesel stocks have started to build in recent weeks, traders and industry analysts have "
     }
   ]
 }
