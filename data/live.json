@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:14:52.376368+00:00",
+  "generated_at": "2027-01-01T03:55:50.694774+00:00",
   "stories": [
     {
       "category": "macro",
@@ -58,6 +58,15 @@
     {
       "category": "macro",
       "impact": "medium",
+      "time": "Thu, 31 Dec 2026 18:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Libya’s Oil Revival Faces a Crisis of Confidence",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "With Africa’s largest proven crude reserves and vast areas still unexplored, Libya remains one of the continent’s most promising frontiers for oil and gas exploration. The February licensing round (launched in early 2025"
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
       "time": "Thu, 31 Dec 2026 10:00:00 -0600",
       "source": "OilPrice.com",
       "headline": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
@@ -81,15 +90,6 @@
       "headline": "China’s Diesel Exports Set for 40% Jump in January",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "China is expected to boost its diesel exports by at least 40% in January from December as export margins remain robust and domestic diesel stocks have started to build in recent weeks, traders and industry analysts have "
-    },
-    {
-      "category": "chips",
-      "impact": "medium",
-      "time": "Wed, 30 Dec 2026 13:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "China Challenges U.S. AI Dominance With New Global Organization",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "China has closed out 2026 by building up an organization designed to help Beijing attain global leadership in AI development. The World Artificial Intelligence Cooperation Organization (WAICO), officially minted this pas"
     }
   ]
 }
