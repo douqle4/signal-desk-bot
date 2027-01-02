@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:16:38.862504+00:00",
+  "generated_at": "2027-01-02T01:27:40.017485+00:00",
   "stories": [
     {
       "category": "macro",
@@ -20,6 +20,15 @@
       "summary": "Scheduled economic release."
     },
     {
+      "category": "minerals",
+      "impact": "high",
+      "time": "Fri, 01 Jan 2027 17:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Cuba’s Critical Minerals Come Under Scrutiny After U.S. Strike",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "The U.S. strike on Cuba has brought into sharp focus the Cuba-China trade in critical minerals and energy as analysts question whether Cuba’s cobalt and nickel deposits may have played a role in the Trump Administration’"
+    },
+    {
       "category": "geo",
       "impact": "high",
       "time": "Thu, 31 Dec 2026 16:00:00 -0600",
@@ -38,15 +47,6 @@
       "summary": "Two key elements form the core view of the leadership of the ‘Five Eyes’ security collective (U.S., Great Britain, Canada, Australia and New Zealand) and the European Union (EU) of 27 member states regarding Russia. Firs"
     },
     {
-      "category": "geo",
-      "impact": "high",
-      "time": "Thu, 31 Dec 2026 03:28:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Oil prices climbed more than 5% on Thursday, the last trading day of 2026, after reports that President Donald Trump is considering a return to major military strikes on Iran. Brent crude rose $4.70, or 5.57%, to $89.02 "
-    },
-    {
       "category": "macro",
       "impact": "medium",
       "time": "2026-12-28T09:30:00-05:00",
@@ -54,6 +54,15 @@
       "headline": "USD President Trump Speaks",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "Fri, 01 Jan 2027 16:00:00 -0600",
+      "source": "OilPrice.com",
+      "headline": "Democrats Prepare to Challenge Trump’s Grip on US Foreign Policy",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "When the 120th US Congress is sworn in on January 3, Democrats will take control of both chambers with their largest House majority in decades and their largest Senate majority since 2009, opening a new front in Washingt"
     },
     {
       "category": "macro",
@@ -81,15 +90,6 @@
       "headline": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "Uzbekistan’s growing international profile stands in contrast to the economic hardships many of its citizens face at home.Throughout 2026, state television and social media feeds were saturated with images of President S"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Thu, 31 Dec 2026 03:30:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "U.S. Rig Count Posts First Annual Gain Since 2022",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "The number of active drilling rigs for oil and gas in the United States remained the same during the latest reporting period, according to data that Baker Hughes published Wednesday in its final report of the year. The t"
     }
   ]
 }
