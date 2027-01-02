@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:27:40.017485+00:00",
+  "generated_at": "2027-01-02T08:20:07.657847+00:00",
   "stories": [
     {
       "category": "macro",
@@ -50,6 +50,15 @@
       "category": "macro",
       "impact": "medium",
       "time": "2026-12-28T09:30:00-05:00",
+      "source": "ForexFactory calendar",
+      "headline": "USD President Trump Speaks",
+      "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
+      "summary": "Scheduled economic release."
+    },
+    {
+      "category": "macro",
+      "impact": "medium",
+      "time": "2027-01-02T09:00:00-05:00",
       "source": "ForexFactory calendar",
       "headline": "USD President Trump Speaks",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
