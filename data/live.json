@@ -1,14 +1,23 @@
 {
-  "generated_at": "2027-01-02T08:20:07.657847+00:00",
+  "generated_at": "2027-01-02T15:39:33.459219+00:00",
   "stories": [
     {
-      "category": "macro",
+      "category": "geo",
       "impact": "critical",
-      "time": "Thu, 31 Dec 2026 05:12:00 -0600",
+      "time": "Sat, 02 Jan 2027 07:57:28 -0600",
       "source": "OilPrice.com",
-      "headline": "Oil’s War Premium Returns With a Vengeance",
+      "headline": "Iran War Triggers Widespread Disruptions Across Gulf Energy Ports",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Oil traders had several reasons to put a war premium into crude this week. Until Thursday, they had even more reason to take it back out. The U.S. strike on Cuba briefly brought in buyers, tanker attacks kept the Strait "
+      "summary": "Oil and gas export operations across the Middle East are facing renewed disruptions as the U.S.-Israeli war with Iran escalates, triggering emergency port closures, tanker evacuations and production shutdowns across seve"
+    },
+    {
+      "category": "geo",
+      "impact": "critical",
+      "time": "Sat, 02 Jan 2027 03:09:29 -0600",
+      "source": "OilPrice.com",
+      "headline": "U.S. and Israel Reignite Iran War With Massive Wave of Strikes",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "The United States and Israel have launched a major new offensive against Iran, ending months of military stalemate and plunging the Middle East into renewed conflict just as global energy markets were beginning to recove"
     },
     {
       "category": "macro",
@@ -18,6 +27,15 @@
       "headline": "USD FOMC Meeting Minutes",
       "why": "Scheduled USD data release — historically moves USD pairs, yields, and risk sentiment.",
       "summary": "Scheduled economic release."
+    },
+    {
+      "category": "geo",
+      "impact": "high",
+      "time": "Sat, 02 Jan 2027 03:42:39 -0600",
+      "source": "OilPrice.com",
+      "headline": "Deadly Airstrikes Sweep Iraq as U.S. Embassy Comes Under Attack",
+      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
+      "summary": "A wave of airstrikes has hit Iraq as renewed fighting between the U.S., Israel, and Iran quickly spills over into the wider Middle East. Explosions have been reported in Baghdad, Karbala, Anbar, Wasit and Saladin provinc"
     },
     {
       "category": "minerals",
@@ -36,15 +54,6 @@
       "headline": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "U.S. auto industry leaders are joining their Canadian counterparts in warning that President Donald Trump’s proposed tariff increases could severely disrupt manufacturing on both sides of the border, according to CBC. Tr"
-    },
-    {
-      "category": "geo",
-      "impact": "high",
-      "time": "Thu, 31 Dec 2026 04:36:51 -0600",
-      "source": "OilPrice.com",
-      "headline": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Two key elements form the core view of the leadership of the ‘Five Eyes’ security collective (U.S., Great Britain, Canada, Australia and New Zealand) and the European Union (EU) of 27 member states regarding Russia. Firs"
     },
     {
       "category": "macro",
@@ -90,15 +99,6 @@
       "headline": "Libya’s Oil Revival Faces a Crisis of Confidence",
       "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
       "summary": "With Africa’s largest proven crude reserves and vast areas still unexplored, Libya remains one of the continent’s most promising frontiers for oil and gas exploration. The February licensing round (launched in early 2025"
-    },
-    {
-      "category": "macro",
-      "impact": "medium",
-      "time": "Thu, 31 Dec 2026 10:00:00 -0600",
-      "source": "OilPrice.com",
-      "headline": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
-      "why": "Flagged by keyword match on the headline/summary — check the source for full context.",
-      "summary": "Uzbekistan’s growing international profile stands in contrast to the economic hardships many of its citizens face at home.Throughout 2026, state television and social media feeds were saturated with images of President S"
     }
   ]
 }
